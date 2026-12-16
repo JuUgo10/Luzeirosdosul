@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap");
+body:has(#campori){margin:0;background:#f7f6ee;color:#1e2922}
+#campori{--forest:#171d19;--paper:#f7f6ee;--white:#fffef9;--line:#d5d9cb;--muted:#536057;--red:#943c30;--gold:#f7d11c;font:400 1rem/1.5 "DM Sans",system-ui,sans-serif;background:var(--paper);color:#1e2922;min-height:100vh;color-scheme:light}
+#campori *,#campori *::before,#campori *::after{box-sizing:border-box}
+#campori [hidden]{display:none!important}
+#campori :where(h1,h2,h3,p){margin:0;color:inherit;letter-spacing:normal}
+#campori a{color:inherit}
+#campori button,#campori input,#campori select,#campori textarea{font:inherit;color:inherit}
+#campori button,#campori a{touch-action:manipulation}
+#campori button{cursor:pointer}
+#campori button:disabled{opacity:.55;cursor:wait}
+#campori :focus-visible{outline:3px solid #aa6921;outline-offset:3px}
+#campori .ca-wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
+#campori .ca-header{background:#0b0e0c;color:#fffdf2;border-top:4px solid transparent;border-image:linear-gradient(to right,#e43e32 0 36%,#f7d11c 36% 74%,#353735 74%) 1}
+#campori .ca-head-inner{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#campori .ca-brand{display:inline-flex;align-items:center;gap:.75rem;text-decoration:none;font-weight:750}
+#campori .ca-brand img{width:38px;height:38px;object-fit:contain}
+#campori .ca-toplinks{display:flex;align-items:center;gap:1rem;font-size:.92rem}
+#campori .ca-toplinks a{text-underline-offset:.22em}
+#campori .ca-skip{position:absolute;top:-100px;left:1rem;background:white;padding:.7rem;z-index:2}
+#campori .ca-skip:focus{top:1rem}
+#campori .ca-hero{background:var(--forest);color:#f6f4df}
+#campori .ca-heading{display:flex;gap:2rem;justify-content:space-between;align-items:center;padding-block:2.6rem 2.8rem}
+#campori .ca-kicker{font-size:.79rem;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:#e4c34e;margin-bottom:.35rem}
+#campori h1{font:700 clamp(2.7rem,6.2vw,5rem)/1.03 "Barlow Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.025em}
+#campori .ca-sub{margin-top:.6rem;color:#d9e0d3;font-size:1.02rem}
+#campori .ca-date{padding-left:2rem;border-left:1px solid #72806a;min-width:12rem}
+#campori .ca-date b{display:block;color:var(--gold);font:700 3.2rem/1 "Barlow Condensed","Arial Narrow",sans-serif}
+#campori .ca-date span{font-size:.98rem;font-weight:650}
+#campori .ca-main{padding-block:1.35rem 3rem}
+#campori .ca-tabs{display:flex;gap:.38rem;overflow:auto;padding:0 0 .9rem;border-bottom:1px solid var(--line);scrollbar-width:thin}
+#campori .ca-tab{color:#37473b;white-space:nowrap;padding:.48rem .85rem;border:1px solid transparent;background:transparent;border-radius:6px;font-weight:650;min-height:44px}
+#campori .ca-tab[aria-pressed=true]{background:#263e2e;color:#fffef2}
+#campori .ca-toolbar{display:flex;align-items:end;gap:.7rem;flex-wrap:wrap;margin:1.2rem 0 .85rem}
+#campori .ca-search{flex:1 1 250px}
+#campori .ca-control{display:flex;flex-direction:column;gap:.27rem;min-width:0}
+#campori .ca-control>span{font-size:.88rem;font-weight:650}
+#campori :is(input,select,textarea){display:block;width:100%;border:1px solid #a5b1a3;border-radius:5px;background:#fffefb;padding:.57rem .7rem;min-height:44px}
+#campori textarea{resize:vertical;min-height:6rem}
+#campori .ca-button{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;border:1px solid #819381;background:var(--white);color:#233b28;border-radius:5px;padding:.52rem .95rem;font-weight:700;text-decoration:none}
+#campori .ca-button.primary{background:var(--forest);color:white;border-color:var(--forest)}
+#campori .ca-button.gold{background:var(--gold);color:#23271b;border-color:var(--gold)}
+#campori .ca-button:hover{filter:brightness(.95)}
+#campori .ca-filters{display:flex;flex:2 1 460px;flex-wrap:wrap;gap:.6rem;align-items:end}
+#campori .ca-filters label{flex:1 1 118px}
+#campori .ca-info{padding:.8rem 1rem;border-left:3px solid #b58d25;background:#fbf0cd;color:#3e3827;margin:.7rem 0}
+#campori .ca-info a,#campori .ca-info button{margin-left:.45rem}
+#campori .ca-info:empty{display:none}
+#campori .ca-heading-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 .8rem}
+#campori h2{font:700 2rem/1.1 "Barlow Condensed","Arial Narrow",system-ui,sans-serif}
+#campori .ca-meta{font-size:.92rem;color:var(--muted)}
+#campori .ca-group{background:var(--white);border:1px solid var(--line);border-radius:8px;margin-bottom:.75rem;overflow:clip}
+#campori .ca-group summary{list-style:none;display:flex;align-items:center;gap:.8rem;padding:.85rem 1rem;min-height:50px;cursor:pointer;font-size:1.06rem;font-weight:700}
+#campori summary::-webkit-details-marker{display:none}
+#campori .ca-group summary::before{content:"+";color:var(--red);font-weight:600;font-size:1.22rem;line-height:1}
+#campori .ca-group[open] summary::before{content:"−"}
+#campori .ca-group[open] summary{border-bottom:1px solid var(--line);background:#eef0e6}
+#campori .ca-count{margin-left:auto;color:var(--muted);font-size:.86rem;font-weight:550;white-space:nowrap}
+#campori .ca-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:52px;padding:.7rem 1.05rem .7rem 2.45rem;text-decoration:none;border-bottom:1px solid #e7e9de}
+#campori .ca-row:hover,#campori .ca-row:focus-visible{background:#fbf3ce}
+#campori .ca-row-title{display:block;font-weight:650;line-height:1.3}
+#campori .ca-row-info{display:block;font-size:.87rem;color:var(--muted);margin-top:.12rem}
+#campori .ca-row-end{font-weight:600;font-size:.9rem;color:var(--red);text-align:right;flex-shrink:0;max-width:9.7rem}
+#campori .ca-notes{padding:.65rem 1.05rem .85rem 2.45rem;color:var(--muted);font-size:.94rem}
+#campori .ca-notes p+p{margin-top:.45rem}
+#campori .ca-empty{padding:2rem 1rem;border:1px dashed #aab69e;border-radius:6px}
+#campori .ca-footer{padding:1rem 0 2rem;color:var(--muted);font-size:.9rem}
+#campori .ca-dialog{position:fixed;inset:0;margin:auto;width:min(660px,calc(100% - 2rem));height:fit-content;max-height:88dvh;border:0;border-radius:12px;background:#fffef9;color:#1e2922;padding:0;overflow:auto;box-shadow:0 18px 80px #07160f55}
+#campori .ca-dialog::backdrop{background:#0d2019ad}
+#campori .ca-dialog-inner{padding:1.5rem;overflow-wrap:anywhere}
+#campori .ca-dialog-head{display:flex;align-items:start;gap:1rem;justify-content:space-between}
+#campori .ca-dialog h2{font-size:clamp(1.75rem,4vw,2.5rem);max-width:33ch}
+#campori .ca-close{border:1px solid var(--line);border-radius:50%;background:transparent;font-size:1.45rem;line-height:1;width:44px;height:44px;flex:none}
+#campori .ca-where{color:var(--red);font-size:.86rem;font-weight:650;margin-bottom:.28rem}
+#campori .ca-detail{margin:.9rem 0;white-space:pre-line}
+#campori .ca-details-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;color:var(--red);font-weight:650;font-size:.94rem}
+#campori .ca-detail-links{display:flex;gap:1rem;flex-wrap:wrap;margin:.8rem 0}
+#campori .ca-detail-links a,#campori .ca-mini{text-decoration:underline;text-underline-offset:.2em;font-size:.92rem}
+#campori .ca-mini{border:0;background:transparent;padding:.1rem .2rem;color:#385b40;min-height:36px;cursor:pointer}
+#campori .ca-edit{border-top:1px solid var(--line);padding-top:.95rem;margin-top:1rem}
+#campori .ca-edit h3{font-size:1.07rem;font-weight:750;margin-bottom:.8rem}
+#campori .ca-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+#campori .ca-full{grid-column:1/-1}
+#campori .ca-inline{display:flex;align-items:end;gap:.35rem}
+#campori .ca-inline label{flex:1}
+#campori .ca-actions{display:flex;gap:.6rem;align-items:center;justify-content:space-between;margin-top:1rem;flex-wrap:wrap}
+#campori .ca-message{font-size:.94rem;color:var(--red);white-space:pre-line}
+#campori .ca-notice{font-size:.94rem;color:#29563b}
+@media(max-width:680px){
+ #campori .ca-wrap{width:calc(100% - 1.6rem)}
+ #campori .ca-heading{padding:1.5rem 0;gap:.65rem}
+ #campori .ca-date{min-width:5.1rem;padding-left:.7rem}
+ #campori .ca-date b{font-size:1.85rem}#campori .ca-date span{font-size:.78rem}
+ #campori .ca-toplinks{gap:.6rem}#campori .ca-toplinks>a:first-child:not(:last-child){display:none}
+ #campori .ca-head-inner{min-height:58px}#campori .ca-brand{gap:.4rem}
+ #campori .ca-tab{padding:.42rem .7rem}
+ #campori .ca-row{padding:.75rem .8rem .75rem 1.05rem;gap:.5rem}
+ #campori .ca-notes{padding:.6rem 1rem}#campori .ca-row-end{font-size:.84rem;max-width:6.3rem}
+ #campori .ca-dialog{width:calc(100% - .8rem);max-height:94dvh}#campori .ca-dialog-inner{padding:1rem}
+ #campori .ca-search{flex-basis:100%}#campori .ca-filters{flex-basis:100%}#campori .ca-filters label{flex-basis:90px}
+ #campori .ca-grid{gap:.6rem}#campori .ca-extra-wide{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){#campori *{scroll-behavior:auto}}
