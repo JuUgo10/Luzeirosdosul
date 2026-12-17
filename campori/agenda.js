@@ -65,6 +65,22 @@ function showAlert(text, retry) {
   if (retry) alertBox.append(button("Tentar novamente","ca-mini",refresh));
 }
 
+async function readAgendaJSON(url, options = {}) {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(url, {...options, signal:controller.signal});
+    if (response.status === 401) throw Error("Sua sessão terminou. Entre no painel novamente.");
+    if (!response.ok) throw Error("Não foi possível carregar os dados da agenda.");
+    return await response.json();
+  } catch (error) {
+    if (controller.signal.aborted) throw Error("A conexão demorou para responder.");
+    throw error;
+  } finally {
+    window.clearTimeout(timer);
+  }
+}
+
 const header = el("header","ca-header"), head = el("div","ca-wrap ca-head-inner");
 const brand = link("",team ? "/" : "../","ca-brand");
 const mark = el("img");
@@ -104,7 +120,6 @@ footer.append(link("Abrir a agenda completa em PDF",pdf));
 if (team) footer.append(document.createTextNode(" · "),link("Site do Luzeiros do Sul",new URL("../",publicPage).href));
 const modal = el("dialog","ca-dialog"); modal.setAttribute("aria-labelledby","ca-item-title");
 main.append(nav,toolbar,alertBox,notice,listHead,list);
-root.replaceChildren(skip,header,hero,main,footer,modal);
 let tabButtons = {};
 function customItem(row) {
   return {id:row.id, task:row.id, title:row.title || "Novo item da equipe", group:"equipe", detail:"", track:true, custom:true};
@@ -192,9 +207,7 @@ async function refresh() {
   if (!team || fetching || !catalog) return;
   fetching = true;
   try {
-    const response = await fetch("/api/campori",{cache:"no-store",headers:{Accept:"application/json"}});
-    if (!response.ok) throw Error(response.status === 401 ? "Sua sessão terminou. Entre no painel novamente." : "Não foi possível sincronizar a agenda da equipe.");
-    const payload = await response.json();
+    const payload = await readAgendaJSON("/api/campori",{cache:"no-store",headers:{Accept:"application/json"}});
     if (!Array.isArray(payload.rows)) throw Error("Não foi possível ler a agenda da equipe.");
     const first = !loaded; let changed = first;
     for (const row of payload.rows) {
@@ -303,7 +316,8 @@ function buildEditor(item) {
 function followURL() {
   if (!catalog) return;
   const url = new URL(location.href), wanted = url.searchParams.get("item");
-  active = Object.hasOwn(tabs,url.searchParams.get("aba")) ? url.searchParams.get("aba") : "agenda";
+  const tab = url.searchParams.get("aba");
+  active = Object.prototype.hasOwnProperty.call(tabs,tab) ? tab : "agenda";
   renderList();
   if (!wanted) { if (modal.open) closeDetail(); return; }
   const item = official.get(wanted) || (team && rows.has(wanted) && wanted.startsWith("equipe-") ? customItem(rows.get(wanted)) : null);
@@ -312,9 +326,9 @@ function followURL() {
 }
 async function start() {
   try {
-    const response = await fetch(new URL("catalogo.json",assets));
-    if (!response.ok) throw Error();
-    catalog = await response.json(); byGroup = new Map(catalog.groups.map(g => [g.id,g])); official = new Map(catalog.items.map(i => [i.id,i]));
+    const embedded = document.getElementById("campori-catalogo");
+    catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json",assets));
+    byGroup = new Map(catalog.groups.map(g => [g.id,g])); official = new Map(catalog.items.map(i => [i.id,i]));
     tabs = {...catalog.tabs,...(team ? {equipe:"Espaços da equipe"} : {})};
     for (const [key,name] of Object.entries(tabs)) {
       const b = button(name,"ca-tab",() => {
@@ -326,6 +340,7 @@ async function start() {
     search.addEventListener("input",renderList);
     [statusFilter,whoFilter,spaceFilter].forEach(s => s.addEventListener("change",renderList));
     window.addEventListener("popstate",followURL);
+    root.replaceChildren(skip,header,hero,main,footer,modal);
     followURL();
     if (team) {
       showAlert("Carregando as atualizações da equipe…"); await refresh();
@@ -334,7 +349,8 @@ async function start() {
       window.setInterval(() => { if (!document.hidden) refresh(); },15000);
     }
   } catch {
-    alertBox.replaceChildren(document.createTextNode("Não foi possível carregar a agenda."),link("Abrir o PDF",pdf),button("Tentar novamente","ca-mini",() => location.reload()));
+    const feedback = root.querySelector("[data-agenda-status]") || alertBox;
+    feedback.replaceChildren(document.createTextNode("Não foi possível abrir a versão interativa. "),link("Abrir a agenda em PDF",pdf),button("Tentar novamente","ca-mini",() => location.reload()));
   }
 }
 start();
