@@ -101,3 +101,26 @@ body:has(#campori){margin:0;background:#f7f6ee;color:#1e2922}
  #campori .ca-grid{gap:.6rem}#campori .ca-extra-wide{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){#campori *{scroll-behavior:auto}}
+
+#campori .ca-checklist-link{margin-top:1.1rem}
+#campori .ca-heading-row:has(+.ca-checklist-help:not([hidden])){margin-bottom:.4rem}
+#campori .ca-checklist-help{margin-bottom:.65rem}
+#campori .ca-filter-box{flex:1 1 13rem;min-width:0}
+#campori .ca-filter-box>summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+#campori .ca-filter-box .ca-filters{padding:.3rem 0}
+#campori .ca-check-row{display:grid;grid-template-columns:3.6rem minmax(0,1fr);align-items:stretch;border-bottom:1px solid #e7e9de}
+#campori .ca-check-row .ca-row{min-width:0;border-bottom:0;padding-left:.25rem}
+#campori .ca-check-row .ca-row>span:first-child{min-width:0;overflow-wrap:anywhere}
+#campori .ca-check-row[data-done=true]{background:#f0f3ea}
+#campori .ca-check-row[data-done=true] .ca-row-title{text-decoration:line-through;text-decoration-thickness:1px;color:#49634c}
+#campori .ca-check{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:44px;padding:.6rem;cursor:pointer}
+#campori .ca-check input[type=checkbox]{appearance:auto;width:23px;height:23px;min-height:0;flex:none;margin:0;padding:0;accent-color:#285b3a;cursor:pointer}
+#campori .ca-check input:disabled{cursor:wait;opacity:.6}
+#campori .ca-check-caption{margin-top:.8rem;justify-content:flex-start;border:1px solid var(--line);border-radius:6px;background:#f4f4e9;font-weight:650}
+#campori .ca-edit-link{display:block;font-size:.88rem;text-decoration:underline;text-underline-offset:.18em;color:#31503a}
+@media(max-width:680px){
+ #campori .ca-check-row{grid-template-columns:2.8rem minmax(0,1fr)}
+ #campori .ca-filter-box{flex-basis:100%}
+ #campori .ca-toolbar:has(.ca-filter-box){gap:.1rem}
+ #campori .ca-heading-row{column-gap:.5rem}
+}

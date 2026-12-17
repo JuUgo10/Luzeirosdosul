@@ -2,19 +2,22 @@ const root = document.querySelector("#campori");
 const team = root.dataset.mode === "equipe";
 const publicPage = "https://juugo10.github.io/Luzeirosdosul/campori/";
 const teamPage = "https://luzeiros-do-sul-pontuacao.juugo10.chatgpt.site/campori";
+const checklistPage = teamPage + "?aba=checklist";
+const defaultTab = team ? "checklist" : "agenda";
 const assets = new URL(root.dataset.assets || "./", location.href);
 const pdf = new URL("agenda-impressao.pdf",assets).href;
 const statuses = {pendente:"Pendente", andamento:"Em andamento", concluido:"Concluído", dispensado:"Dispensado"};
-const fields = {title:"Título", assignee:"Responsável", space:"Espaço", status:"Andamento", dueDate:"Data combinada", dueTime:"Hora combinada", note:"Observações"};
+const fields = {title:"Nome da tarefa", assignee:"Responsável", space:"Espaço", status:"Andamento", dueDate:"Data combinada", dueTime:"Hora combinada", note:"Observações"};
 const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const sortPt = (a,b) => a.localeCompare(b,"pt-BR");
 const emptyRow = id => ({id, title:"", assignee:"", space:"", status:"pendente", dueDate:"", dueTime:"", note:"", revision:0});
 const localDate = date => date ? date.split("-").reverse().join("/") : "";
 let catalog, byGroup, official, tabs;
-let active = new URL(location.href).searchParams.get("aba") || "agenda";
+let active = new URL(location.href).searchParams.get("aba") || defaultTab;
 let rows = new Map(), viewer = "", loaded = false, fetching = false;
 let openItem = null, editor = null, lastTrigger = null, lastView = "";
 const expanded = new Map();
+const checking = new Map();
 function el(tag, cls, value) {
   const node = document.createElement(tag);
   if (cls) node.className = cls;
@@ -36,7 +39,7 @@ function locationFor(base, tab, id) {
   const url = new URL(base,location.href);
   url.search = "";
   url.hash = "";
-  if (tab && tab !== "agenda") url.searchParams.set("aba",tab);
+  if (tab) url.searchParams.set("aba",tab);
   if (id) url.searchParams.set("item",id);
   return url.href;
 }
@@ -88,11 +91,13 @@ mark.src = team ? "/clube.png" : "../assets/favicon.svg"; mark.alt = "";
 brand.append(mark,document.createTextNode("Luzeiros do Sul"));
 const topLinks = el("nav","ca-toplinks");
 topLinks.setAttribute("aria-label","Links do clube");
-topLinks.append(link("Agenda em PDF",pdf),link(team ? "Painel do clube" : "Área da diretoria",team ? "/" : teamPage));
+topLinks.append(link("Agenda em PDF",pdf));
+if (team) topLinks.append(link("Painel do clube","/"));
 head.append(brand,topLinks); header.append(head);
 const skip = link("Ir para a agenda","#conteudo","ca-skip");
 const hero = el("div","ca-hero"), heading = el("div","ca-wrap ca-heading"), intro = el("div"), dates = el("div","ca-date");
 intro.append(el("p","ca-kicker","VI Campori Sul-Americano • Barretos, SP"),el("h1","","Agenda do Campori Ômega"),el("p","ca-sub",team ? "Organização da diretoria do Luzeiros do Sul" : "Programação e preparação do Luzeiros do Sul"));
+if (!team) intro.append(link("Abrir checklist da diretoria",checklistPage,"ca-button gold ca-checklist-link"));
 dates.append(el("b","","12–17"),el("span","","janeiro de 2027")); heading.append(intro,dates); hero.append(heading);
 const main = el("main","ca-main ca-wrap"); main.id = "conteudo"; main.tabIndex = -1;
 const nav = el("nav","ca-tabs"); nav.setAttribute("aria-label","Seções da agenda");
@@ -104,12 +109,16 @@ const whoFilter = select([["","Todos"]]), spaceFilter = select([["","Todos"]]);
 if (team) {
   const filters = el("div","ca-filters");
   filters.append(label("Andamento",statusFilter),label("Responsável",whoFilter),label("Espaço",spaceFilter));
-  toolbar.append(filters);
+  const filterBox = el("details","ca-filter-box");
+  filterBox.append(el("summary","","Filtrar tarefas"),filters);
+  toolbar.append(filterBox);
 }
 const alertBox = el("div","ca-info"); alertBox.setAttribute("role","status");
 const notice = el("p","ca-notice"); notice.setAttribute("role","status");
 const listHead = el("div","ca-heading-row"), listTitle = el("h2"), count = el("span","ca-meta");
 count.setAttribute("aria-live","polite"); listHead.append(listTitle,count);
+const checklistHelp = el("p","ca-meta ca-checklist-help","Toque no quadrado para marcar ou desmarcar. A marcação é salva para a equipe. Em Editar, você pode mudar a tarefa e o responsável.");
+checklistHelp.hidden = true;
 if (team) listHead.append(button("+ Novo item","ca-button primary",() => {
   if (!loaded) { showAlert("Conecte-se ao painel para criar um item.",true); return; }
   const id = "equipe-" + crypto.randomUUID();
@@ -119,13 +128,19 @@ const list = el("div"), footer = el("footer","ca-footer ca-wrap");
 footer.append(link("Abrir a agenda completa em PDF",pdf));
 if (team) footer.append(document.createTextNode(" · "),link("Site do Luzeiros do Sul",new URL("../",publicPage).href));
 const modal = el("dialog","ca-dialog"); modal.setAttribute("aria-labelledby","ca-item-title");
-main.append(nav,toolbar,alertBox,notice,listHead,list);
+if (team) main.append(nav,listHead,checklistHelp,toolbar,alertBox,notice,list);
+else main.append(nav,toolbar,alertBox,notice,listHead,list);
 let tabButtons = {};
 function customItem(row) {
   return {id:row.id, task:row.id, title:row.title || "Novo item da equipe", group:"equipe", detail:"", track:true, custom:true};
 }
 function allCustom() { return [...rows.values()].filter(row => row.id.startsWith("equipe-")).map(customItem); }
 function rowFor(item) { return rows.get(item.task) || emptyRow(item.task); }
+function taskTitle(item) { return (team && rows.get(item.task)?.title) || item.title; }
+function remember(row) {
+  if ((rows.get(row.id)?.revision ?? 0) <= row.revision) rows.set(row.id,row);
+  return rows.get(row.id);
+}
 function filterItem(item, query) {
   const data = team ? rowFor(item) : {};
   if (team && ((statusFilter.value || whoFilter.value || spaceFilter.value) && !item.track)) return false;
@@ -135,8 +150,29 @@ function filterItem(item, query) {
   if (!query) return true;
   return normalize([item.title,item.detail,item.when,item.points,byGroup.get(item.group)?.name,data.title,data.assignee,data.space,data.note].join(" ")).includes(query);
 }
+function checklistGroups(query) {
+  // A task may also feature in the programme or in a point-scoring table.
+  // Prefer its own entry and retain a matching alternative when searching.
+  const matches = new Map();
+  for (const item of catalog.items) {
+    if (!item.track || !filterItem(item,query)) continue;
+    const existing = matches.get(item.task);
+    if (!existing || item.id === item.task ||
+        (existing.id !== existing.task && byGroup.get(item.group).tab === "pontos")) matches.set(item.task,item);
+  }
+  const buckets = new Map();
+  buckets.set("equipe",{id:"check/equipe",name:"Itens criados pela equipe",notes:[],items:allCustom().filter(i => filterItem(i,query))});
+  for (const tab of Object.keys(catalog.tabs)) {
+    for (const group of catalog.groups.filter(g => g.tab === tab)) {
+      buckets.set(group.id,{id:"check/" + group.id,name:group.name,notes:[],items:[]});
+    }
+  }
+  for (const item of matches.values()) buckets.get(item.group).items.push(item);
+  return [...buckets.values()].filter(g => g.items.length);
+}
 function visibleGroups() {
   const query = normalize(search.value.trim());
+  if (team && active === "checklist") return checklistGroups(query);
   if (team && active === "equipe" && !query) {
     const groups = new Map(), seen = new Set();
     for (const item of [...catalog.items,...allCustom()]) {
@@ -156,9 +192,85 @@ function visibleGroups() {
   }
   return [...buckets.values()].filter(g => g.items.length);
 }
+
+async function writeTeamTask(method, data) {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(),20000);
+  try {
+    const response = await fetch("/api/campori",{
+      method,credentials:"same-origin",signal:controller.signal,
+      headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)
+    });
+    if (response.status === 401) throw Error("Sua sessão terminou. Entre no painel novamente.");
+    const payload = await response.json();
+    if (!payload.row || (!response.ok && response.status !== 409)) throw Error(payload.error || "Não foi possível salvar. Tente novamente.");
+    return {row:payload.row, conflict:response.status === 409};
+  } catch (error) {
+    if (controller.signal.aborted) throw Error("A confirmação demorou. Confira o estado da tarefa antes de tentar novamente.");
+    throw error;
+  } finally { window.clearTimeout(timer); }
+}
+
+function setBoxState(box) {
+  const id = box.dataset.checkTask;
+  box.checked = checking.has(id) ? checking.get(id) : rows.get(id)?.status === "concluido";
+  box.disabled = !loaded || checking.has(id) || Boolean(openItem?.task === id && editor?.saving());
+}
+function syncBoxes(id) {
+  for (const box of root.querySelectorAll("input[data-check-task]")) {
+    if (box.dataset.checkTask === id) setBoxState(box);
+  }
+}
+function completionControl(item, withText = false) {
+  const wrap = el("label",withText ? "ca-check ca-check-caption" : "ca-check");
+  const box = el("input");
+  box.type = "checkbox";
+  box.dataset.checkTask = item.task;
+  box.dataset.checkEntry = item.id;
+  box.setAttribute("aria-label","Tarefa concluída: " + taskTitle(item));
+  setBoxState(box);
+  box.addEventListener("change",() => toggleCompletion(item,box));
+  wrap.append(box);
+  if (withText) wrap.append(el("span","","Tarefa concluída"));
+  return wrap;
+}
+function checkMessage(task, message) {
+  notice.textContent = message;
+  const detailMessage = modal.querySelector("[data-check-feedback]");
+  if (detailMessage && openItem?.task === task) detailMessage.textContent = message;
+}
+async function toggleCompletion(item, box) {
+  if (!loaded || checking.has(item.task)) { setBoxState(box); return; }
+  const checked = box.checked;
+  const fromStatus = rowFor(item).status;
+  const focusRow = document.activeElement === box && list.contains(box);
+  checking.set(item.task,checked);
+  syncBoxes(item.task);
+  checkMessage(item.task,"Salvando a marcação…");
+  try {
+    const result = await writeTeamTask("PATCH",{id:item.task,fromStatus,checked});
+    const latest = remember(result.row);
+    if (openItem?.task === item.task && editor) editor.receiveCheck(latest);
+    if (result.conflict || (latest.status === "concluido") !== checked) {
+      checkMessage(item.task,"Outra pessoa alterou o andamento. A lista mostra a marcação mais recente.");
+    } else {
+      checkMessage(item.task,taskTitle(item) + (checked ? " · Concluída." : " · Pendente."));
+    }
+  } catch (error) {
+    checkMessage(item.task,error instanceof SyntaxError ? "Reabra o painel para renovar sua sessão." : error.message);
+    void refresh();
+  } finally {
+    checking.delete(item.task);
+    renderList();
+    syncBoxes(item.task);
+    if (focusRow && !modal.open && document.activeElement === document.body) {
+      list.querySelector('input[data-check-entry="' + item.id + '"]')?.focus({preventScroll:true});
+    }
+  }
+}
 function itemLink(item) {
   const data = rowFor(item), node = link("",locationFor(location.href,active,item.id),"ca-row");
-  const block = el("span"), title = el("span","ca-row-title",item.title);
+  const block = el("span"), title = el("span","ca-row-title",taskTitle(item));
   block.append(title);
   const meta = [item.when];
   if (team && item.track && loaded) {
@@ -167,12 +279,18 @@ function itemLink(item) {
   }
   if (meta.filter(Boolean).length) block.append(el("span","ca-row-info",meta.filter(Boolean).join(" · ")));
   const end = [item.points,team && item.track && loaded ? statuses[data.status] : ""].filter(Boolean).join(" · ");
-  node.append(block,el("span","ca-row-end",end || "Abrir ›"));
+  const action = el("span","ca-row-end",end || (team && item.track ? "" : "Abrir ›"));
+  if (team && item.track) action.append(el("span","ca-edit-link","Editar"));
+  node.append(block,action);
   node.addEventListener("click",event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault(); lastTrigger = node; openDetail(item,true);
   });
-  return node;
+  if (!team || !item.track) return node;
+  const row = el("div","ca-check-row");
+  row.dataset.done = String(data.status === "concluido");
+  row.append(completionControl(item),node);
+  return row;
 }
 function renderList() {
   if (!catalog) return;
@@ -180,12 +298,17 @@ function renderList() {
   const view = [active,query,statusFilter.value,whoFilter.value,spaceFilter.value].join("|");
   if (view !== lastView) { expanded.clear(); lastView = view; }
   for (const [key,b] of Object.entries(tabButtons)) b.setAttribute("aria-pressed",String(key === active));
-  listTitle.textContent = query ? "Resultados da busca" : tabs[active];
+  const checklist = team && active === "checklist";
+  checklistHelp.hidden = !checklist;
+  listTitle.textContent = checklist ? "Checklist da diretoria" : query ? "Resultados da busca" : tabs[active];
   const total = groups.reduce((n,g) => n + g.items.length,0);
-  count.textContent = total + (total === 1 ? " item" : " itens");
+  const completed = items => items.filter(item => rows.get(item.task)?.status === "concluido").length;
+  const totalCompleted = groups.reduce((n,g) => n + completed(g.items),0);
+  count.textContent = checklist && loaded ? totalCompleted + " de " + total + " concluídos" : total + (total === 1 ? " item" : " itens");
   const nodes = groups.map((g,index) => {
     const group = el("details","ca-group"), summary = el("summary");
-    summary.append(el("span","",g.name),el("span","ca-count",g.items.length + (g.items.length === 1 ? " item" : " itens")));
+    const groupCount = checklist && loaded ? completed(g.items) + " / " + g.items.length : g.items.length + (g.items.length === 1 ? " item" : " itens");
+    summary.append(el("span","",g.name),el("span","ca-count",groupCount));
     group.open = expanded.has(g.id) ? expanded.get(g.id) : Boolean(query || index === 0 || active === "equipe");
     group.addEventListener("toggle",() => { if (group.isConnected && view === lastView) expanded.set(g.id,group.open); });
     group.append(summary,...g.items.map(itemLink));
@@ -214,7 +337,10 @@ async function refresh() {
       if ((rows.get(row.id)?.revision ?? -1) < row.revision) { rows.set(row.id,row); changed = true; }
     }
     viewer = payload.viewer; loaded = true; showAlert("");
-    if (changed) { updateFilters(); renderList(); }
+    if (changed) {
+      updateFilters(); renderList();
+      if (openItem) syncBoxes(openItem.task);
+    }
     if (first) { if (openItem && !editor) openDetail(openItem); else if (!openItem) followURL(); }
     else if (openItem && editor && !editor.dirty() && (rows.get(openItem.task)?.revision ?? 0) > editor.revision()) openDetail(openItem);
   } catch (error) { showAlert(error instanceof SyntaxError ? "Sua sessão precisa ser renovada. Reabra o painel." : error.message,true); }
@@ -231,10 +357,15 @@ function openDetail(item,push = false) {
   openItem = item; editor = null;
   if (item.custom && rows.has(item.task)) item = customItem(rowFor(item));
   const inner = el("div","ca-dialog-inner"), head = el("div","ca-dialog-head"), heading = el("div");
-  const title = el("h2","",item.title); title.id = "ca-item-title";
+  const title = el("h2","",taskTitle(item)); title.id = "ca-item-title";
   heading.append(el("p","ca-where",byGroup.get(item.group)?.name || "Espaços da equipe"),title);
   const close = button("×","ca-close",closeDetail); close.setAttribute("aria-label","Fechar item");
   head.append(heading,close); inner.append(head);
+  if (team && item.track && loaded && (!item.custom || rows.has(item.task))) {
+    const feedback = el("p","ca-notice"); feedback.dataset.checkFeedback = ""; feedback.setAttribute("role","status");
+    inner.append(completionControl(item,true),feedback);
+  }
+  if (!item.custom && taskTitle(item) !== item.title) inner.append(el("p","ca-meta","Na agenda oficial: " + item.title));
   if (item.when || item.points) inner.append(el("p","ca-details-meta",[item.when,item.points].filter(Boolean).join(" · ")));
   if (item.detail) inner.append(el("p","ca-detail",item.detail));
   const sources = el("div","ca-detail-links");
@@ -243,7 +374,7 @@ function openDetail(item,push = false) {
   if (item.task === "inspecao-08") sources.append(link("Abrir o quadro das seis classes",locationFor(location.href,"nos","")));
   if (item.id.startsWith("nos-") && item.group.endsWith("quadro-de-nos-por-classe")) sources.append(link("Ver item 8 da inspeção · 5 pontos",locationFor(location.href,"pontos","inspecao-08")));
   inner.append(sources);
-  if (item.track && !team) inner.append(link("Definir responsável",locationFor(teamPage,active,item.id),"ca-button primary"));
+  if (item.track && !team) inner.append(link("Marcar ou editar no checklist",locationFor(teamPage,"checklist",item.id),"ca-button primary"));
   if (item.track && team && loaded) inner.append(buildEditor(item));
   if (item.track && team && !loaded) inner.append(el("p","ca-info","Aguardando conexão com a área da diretoria."),button("Sincronizar","ca-mini",refresh));
   modal.replaceChildren(inner); if (!modal.open) modal.showModal();
@@ -267,8 +398,10 @@ function buildEditor(item) {
     }
     return field;
   };
-  form.append(el("h3","","Organização da equipe"),grid);
-  if (item.custom) { grid.append(make("title","text",140,"ca-full")); inputs.title.required = true; }
+  form.append(el("h3","",item.custom && !base.revision ? "Criar tarefa" : "Editar tarefa"),grid);
+  grid.append(make("title","text",140,"ca-full"));
+  inputs.title.required = Boolean(item.custom);
+  if (!item.custom) { inputs.title.value = base.title || item.title; inputs.title.placeholder = item.title; }
   const person = make("assignee","text",100,"ca-full");
   if (viewer) person.append(button("Atribuir a mim","ca-mini",() => { inputs.assignee.value = viewer; inputs.assignee.focus(); }));
   grid.append(person,make("space","text",80,"ca-extra-wide"),make("status","select",0,"ca-extra-wide"),make("dueDate","date"),make("dueTime","time"),make("note","textarea",2000,"ca-full"));
@@ -277,39 +410,57 @@ function buildEditor(item) {
   const stamp = el("small","ca-meta");
   const setStamp = row => { stamp.textContent = row.updatedBy ? "Atualizado por " + row.updatedBy + " · " + new Date(row.updatedAt).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"}) : ""; };
   setStamp(base); foot.append(stamp,save); form.append(foot,feedback);
-  const draft = () => Object.fromEntries(Object.entries(inputs).map(([k,input]) => [k,input.value.trim()]));
-  editor = {dirty:() => Object.entries(draft()).some(([k,v]) => v !== base[k]) || save.disabled, revision:() => base.revision};
+  const draft = () => {
+    const values = Object.fromEntries(Object.entries(inputs).map(([k,input]) => [k,input.value.trim()]));
+    if (!item.custom && values.title === item.title) values.title = "";
+    return values;
+  };
+  const adopt = (latest, acceptStatus = false) => {
+    const changes = draft(), conflicts = [];
+    for (const [k,input] of Object.entries(inputs)) {
+      if (changes[k] === base[k] || (k === "status" && acceptStatus)) {
+        input.value = k === "title" && !item.custom && !latest.title ? item.title : latest[k];
+      } else if (latest[k] !== base[k] && changes[k] !== latest[k]) {
+        conflicts.push(fields[k] + " na equipe: " + (k === "status" ? statuses[latest[k]] : latest[k] || "em branco"));
+      }
+    }
+    base = latest; setStamp(latest);
+    return conflicts;
+  };
+  editor = {
+    dirty:() => Object.entries(draft()).some(([k,v]) => v !== base[k]) || save.disabled,
+    saving:() => save.disabled,
+    revision:() => base.revision,
+    receiveCheck(latest) {
+      const conflicts = adopt(latest,true);
+      if (conflicts.length) feedback.textContent = ["Confira as alterações da equipe antes de salvar.",...conflicts].join("\n");
+    }
+  };
   form.addEventListener("submit",async event => {
     event.preventDefault(); if (save.disabled || !form.reportValidity()) return;
+    if (checking.has(item.task)) { feedback.textContent = "Aguarde a confirmação da marcação."; return; }
     const changes = draft();
-    const body = {...emptyRow(item.task),...changes,revision:base.revision};
-    save.disabled = true; feedback.textContent = "Salvando…";
+    const body = {...emptyRow(item.task),...changes,revision:base.revision,editTitle:changes.title !== base.title};
+    save.disabled = true; syncBoxes(item.task); feedback.textContent = "Salvando…";
     try {
-      const response = await fetch("/api/campori",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});
-      const payload = await response.json();
-      if (response.status === 409 && payload.row) {
-        const latest = payload.row, conflicts = [];
-        for (const [k,input] of Object.entries(inputs)) {
-          if (changes[k] === base[k]) input.value = latest[k];
-          else if (latest[k] !== base[k] && changes[k] !== latest[k]) conflicts.push(fields[k] + " na equipe: " + (k === "status" ? statuses[latest[k]] : latest[k] || "em branco"));
-        }
-        base = latest; if ((rows.get(item.task)?.revision ?? 0) <= latest.revision) rows.set(item.task,latest);
-        setStamp(latest); updateFilters(); renderList();
+      const result = await writeTeamTask("POST",body);
+      const row = remember(result.row);
+      if (result.conflict) {
+        const conflicts = adopt(row);
+        updateFilters(); renderList();
         feedback.textContent = ["Outra pessoa atualizou este item. Confira os campos e salve novamente.",...conflicts].join("\n");
         return;
       }
-      if (!response.ok || !payload.row) throw Error(payload.error || "Não foi possível salvar as alterações.");
-      const row = payload.row; if ((rows.get(row.id)?.revision ?? 0) <= row.revision) rows.set(row.id,row);
       updateFilters(); renderList();
       notice.textContent = "Alterações salvas e disponíveis para a equipe.";
       if (openItem?.id === item.id) {
         openDetail(item.custom ? customItem(row) : item);
         const success = el("p","ca-notice","Alterações salvas e disponíveis para a equipe."); success.setAttribute("role","status");
-        success.append(document.createTextNode(" "),link("Ver espaços da equipe",locationFor(location.href,"equipe","")));
+        success.append(document.createTextNode(" "),link("Voltar ao checklist",locationFor(location.href,"checklist","")));
         modal.querySelector("form").append(success);
       }
     } catch (error) { feedback.textContent = (error instanceof SyntaxError ? "Sua sessão precisa ser renovada." : error.message) + " Os campos continuam disponíveis aqui."; }
-    finally { save.disabled = false; }
+    finally { save.disabled = false; syncBoxes(item.task); }
   });
   return form;
 }
@@ -317,7 +468,7 @@ function followURL() {
   if (!catalog) return;
   const url = new URL(location.href), wanted = url.searchParams.get("item");
   const tab = url.searchParams.get("aba");
-  active = Object.prototype.hasOwnProperty.call(tabs,tab) ? tab : "agenda";
+  active = Object.prototype.hasOwnProperty.call(tabs,tab) ? tab : defaultTab;
   renderList();
   if (!wanted) { if (modal.open) closeDetail(); return; }
   const item = official.get(wanted) || (team && rows.has(wanted) && wanted.startsWith("equipe-") ? customItem(rows.get(wanted)) : null);
@@ -329,7 +480,7 @@ async function start() {
     const embedded = document.getElementById("campori-catalogo");
     catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json",assets));
     byGroup = new Map(catalog.groups.map(g => [g.id,g])); official = new Map(catalog.items.map(i => [i.id,i]));
-    tabs = {...catalog.tabs,...(team ? {equipe:"Espaços da equipe"} : {})};
+    tabs = team ? {checklist:"Checklist",...catalog.tabs,equipe:"Espaços da equipe"} : catalog.tabs;
     for (const [key,name] of Object.entries(tabs)) {
       const b = button(name,"ca-tab",() => {
         active = key; search.value = ""; if (modal.open) closeDetail();
