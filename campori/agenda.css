@@ -124,3 +124,61 @@ body:has(#campori){margin:0;background:#f7f6ee;color:#1e2922}
  #campori .ca-toolbar:has(.ca-filter-box){gap:.1rem}
  #campori .ca-heading-row{column-gap:.5rem}
 }
+#campori .ca-region {
+  color: #d9e0d3;
+  font-size: .9rem;
+  margin-top: .35rem;
+}
+#campori .ca-row-schedule, #campori .ca-row-team {
+  display: block;
+  margin-top: .25rem;
+  color: #354836;
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+#campori .ca-row-schedule strong, #campori .ca-time {
+  font-variant-numeric: tabular-nums;
+}
+#campori .ca-row-team, #campori .ca-team-time {
+  color: #6b331d;
+  font-weight: 650;
+}
+#campori .ca-schedule {
+  margin: 1rem 0;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid #61764d;
+  border-radius: .4rem;
+  background: #f5f6ec;
+}
+#campori .ca-schedule h3 {
+  margin: 0 0 .45rem;
+  font-size: 1.12rem;
+}
+#campori .ca-schedule-entry + .ca-schedule-entry {
+  border-top: 1px solid var(--line);
+  margin-top: .7rem;
+  padding-top: .65rem;
+}
+#campori .ca-scope, #campori .ca-time-note, #campori .ca-duration {
+  color: var(--muted);
+  font-size: .92rem;
+}
+#campori .ca-time {
+  margin: .13rem 0;
+  font-size: 1.06rem;
+  font-weight: 700;
+}
+#campori .ca-time-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem .9rem;
+  margin-top: .25rem;
+}
+#campori .ca-time-sources a {
+  font-size: .88rem;
+  text-underline-offset: .17em;
+}
+#campori .ca-team-time, #campori .ca-duration {
+  margin-top: .55rem;
+}

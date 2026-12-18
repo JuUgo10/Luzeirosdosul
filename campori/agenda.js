@@ -8,7 +8,8 @@ const assets = new URL(root.dataset.assets || "./", location.href);
 const pdf = new URL("agenda-impressao.pdf",assets).href;
 const statuses = {pendente:"Pendente", andamento:"Em andamento", concluido:"Concluído", dispensado:"Dispensado"};
 const fields = {title:"Nome da tarefa", assignee:"Responsável", space:"Espaço", status:"Andamento", dueDate:"Data combinada", dueTime:"Hora combinada", note:"Observações"};
-const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(\d{1,2}):(\d{2})\b/g,"$1h$2");
+const regions = {Geral:"Geral do Campori", USB:"União Sul-Brasileira", ASP:"Associação Sul Paranaense", "Luzeiros do Sul":"Luzeiros do Sul"};
 const sortPt = (a,b) => a.localeCompare(b,"pt-BR");
 const emptyRow = id => ({id, title:"", assignee:"", space:"", status:"pendente", dueDate:"", dueTime:"", note:"", revision:0});
 const localDate = date => date ? date.split("-").reverse().join("/") : "";
@@ -97,6 +98,7 @@ head.append(brand,topLinks); header.append(head);
 const skip = link("Ir para a agenda","#conteudo","ca-skip");
 const hero = el("div","ca-hero"), heading = el("div","ca-wrap ca-heading"), intro = el("div"), dates = el("div","ca-date");
 intro.append(el("p","ca-kicker","VI Campori Sul-Americano • Barretos, SP"),el("h1","","Agenda do Campori Ômega"),el("p","ca-sub",team ? "Organização da diretoria do Luzeiros do Sul" : "Programação e preparação do Luzeiros do Sul"));
+intro.append(el("p","ca-region","Associação Sul Paranaense (ASP) · União Sul-Brasileira (USB) · Horário de Brasília"));
 if (!team) intro.append(link("Abrir checklist da diretoria",checklistPage,"ca-button gold ca-checklist-link"));
 dates.append(el("b","","12–17"),el("span","","janeiro de 2027")); heading.append(intro,dates); hero.append(heading);
 const main = el("main","ca-main ca-wrap"); main.id = "conteudo"; main.tabIndex = -1;
@@ -137,6 +139,43 @@ function customItem(row) {
 function allCustom() { return [...rows.values()].filter(row => row.id.startsWith("equipe-")).map(customItem); }
 function rowFor(item) { return rows.get(item.task) || emptyRow(item.task); }
 function taskTitle(item) { return (team && rows.get(item.task)?.title) || item.title; }
+function slotsFor(item) {
+  return (item.schedule || []).map(key => catalog.schedules[key]);
+}
+function teamTime(row) {
+  return [localDate(row.dueDate), row.dueTime].filter(Boolean).join(" às ");
+}
+function unscheduled(item) {
+  if (item.custom) return "Horário a combinar pela equipe";
+  return item.track ? "Sem horário publicado para este item" : "Referência sem horário próprio";
+}
+function scheduleDetails(item) {
+  const section = el("section","ca-schedule");
+  section.setAttribute("aria-label","Horários do item");
+  section.append(el("h3","","Horários do item"));
+  const scheduled = slotsFor(item);
+  for (const slot of scheduled) {
+    const line = el("div","ca-schedule-entry");
+    line.append(el("p","ca-scope",slot.label + " · " + slot.scope),
+      el("p","ca-time",slot.when), el("p","ca-time-note",slot.note));
+    const sources = el("div","ca-time-sources");
+    for (const [code,number] of slot.refs) {
+      const doc = catalog.scheduleSources[code];
+      const suffix = doc.section || ((doc.unit || "p.") + " " + number);
+      const url = new URL(doc.url,assets);
+      if (!doc.section && !doc.unit) url.hash = "page=" + number;
+      sources.append(link(doc.name + " · " + suffix,url.href));
+    }
+    line.append(sources);
+    section.append(line);
+  }
+  const local = team && loaded ? teamTime(rowFor(item)) : "";
+  if (!scheduled.length && (!item.custom || !local))
+    section.append(el("p","ca-time-note",item.when || unscheduled(item)));
+  if (item.duration) section.append(el("p","ca-duration","Duração máxima · " + item.duration));
+  if (local) section.append(el("p","ca-team-time","Combinado pela equipe · " + local));
+  return section;
+}
 function remember(row) {
   if ((rows.get(row.id)?.revision ?? 0) <= row.revision) rows.set(row.id,row);
   return rows.get(row.id);
@@ -148,7 +187,8 @@ function filterItem(item, query) {
   if (team && whoFilter.value && (whoFilter.value === "none" ? !!data.assignee : whoFilter.value !== "val:" + data.assignee)) return false;
   if (team && spaceFilter.value && (spaceFilter.value === "none" ? !!data.space : spaceFilter.value !== "val:" + data.space)) return false;
   if (!query) return true;
-  return normalize([item.title,item.detail,item.when,item.points,byGroup.get(item.group)?.name,data.title,data.assignee,data.space,data.note].join(" ")).includes(query);
+  const scheduleText = slotsFor(item).map(s => [s.label,s.when,s.scope,regions[s.scope],s.note].join(" ")).join(" ");
+  return normalize([item.title,item.detail,item.when,item.points,item.duration,scheduleText,byGroup.get(item.group)?.name,data.title,data.assignee,data.space,data.note,teamTime(data)].join(" ")).includes(query);
 }
 function checklistGroups(query) {
   // A task may also feature in the programme or in a point-scoring table.
@@ -180,7 +220,7 @@ function visibleGroups() {
       seen.add(item.task);
       const name = rowFor(item).space || "Sem espaço";
       if (!groups.has(name)) groups.set(name,[]);
-      groups.get(name).push(item);
+      groups.get(name).push(official.get(item.task) || item);
     }
     return [...groups].sort(([a],[b]) => sortPt(a,b)).map(([name,items]) => ({id:"equipe/" + name,name,items,notes:[]}));
   }
@@ -272,10 +312,19 @@ function itemLink(item) {
   const data = rowFor(item), node = link("",locationFor(location.href,active,item.id),"ca-row");
   const block = el("span"), title = el("span","ca-row-title",taskTitle(item));
   block.append(title);
-  const meta = [item.when];
+  const scheduled = slotsFor(item), local = team && loaded && teamTime(data);
+  for (const slot of scheduled) {
+    const line = el("span","ca-row-schedule");
+    line.append(el("strong","",slot.when),document.createTextNode(" · " + slot.label + " · " + slot.scope));
+    block.append(line);
+  }
+  if (!scheduled.length && (item.when || (item.track && !local)))
+    block.append(el("span","ca-row-info",item.when || unscheduled(item)));
+  if (item.duration) block.append(el("span","ca-row-info","Duração máxima · " + item.duration));
+  if (local) block.append(el("span","ca-row-team","Combinado pela equipe · " + local));
+  const meta = [];
   if (team && item.track && loaded) {
     meta.push(data.assignee || "Sem responsável",data.space);
-    if (data.dueDate || data.dueTime) meta.push("Combinado: " + [localDate(data.dueDate),data.dueTime].filter(Boolean).join(" às "));
   }
   if (meta.filter(Boolean).length) block.append(el("span","ca-row-info",meta.filter(Boolean).join(" · ")));
   const end = [item.points,team && item.track && loaded ? statuses[data.status] : ""].filter(Boolean).join(" · ");
@@ -366,7 +415,8 @@ function openDetail(item,push = false) {
     inner.append(completionControl(item,true),feedback);
   }
   if (!item.custom && taskTitle(item) !== item.title) inner.append(el("p","ca-meta","Na agenda oficial: " + item.title));
-  if (item.when || item.points) inner.append(el("p","ca-details-meta",[item.when,item.points].filter(Boolean).join(" · ")));
+  inner.append(scheduleDetails(item));
+  if (item.points) inner.append(el("p","ca-details-meta",item.points));
   if (item.detail) inner.append(el("p","ca-detail",item.detail));
   const sources = el("div","ca-detail-links");
   if (item.page) sources.append(link("Ver página " + item.page + " da agenda",pdf + "#page=" + item.page));
@@ -478,7 +528,7 @@ function followURL() {
 async function start() {
   try {
     const embedded = document.getElementById("campori-catalogo");
-    catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json",assets));
+    catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json?v=20261217-horarios",assets));
     byGroup = new Map(catalog.groups.map(g => [g.id,g])); official = new Map(catalog.items.map(i => [i.id,i]));
     tabs = team ? {checklist:"Checklist",...catalog.tabs,equipe:"Espaços da equipe"} : catalog.tabs;
     for (const [key,name] of Object.entries(tabs)) {
