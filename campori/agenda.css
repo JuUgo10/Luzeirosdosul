@@ -76,6 +76,12 @@ body:has(#campori){margin:0;background:#f7f6ee;color:#1e2922}
 #campori .ca-details-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;color:var(--red);font-weight:650;font-size:.94rem}
 #campori .ca-detail-links{display:flex;gap:1rem;flex-wrap:wrap;margin:.8rem 0}
 #campori .ca-detail-links a,#campori .ca-mini{text-decoration:underline;text-underline-offset:.2em;font-size:.92rem}
+#campori .ca-documento{padding:.75rem 1rem .85rem;border-bottom:1px solid var(--line)}
+#campori .ca-documento:last-child{border-bottom:0}
+#campori .ca-doc-title{display:inline-block;padding:.2rem 0;font-weight:750;color:#294e35;text-underline-offset:.2em}
+#campori .ca-documento p{margin:.16rem 0;color:var(--muted);font-size:.95rem}
+#campori .ca-doc-publisher{display:inline-block;padding:.3rem 0;font-size:.9rem;text-underline-offset:.15em}
+#campori .ca-local-source{color:var(--muted);font-size:.9rem}
 #campori .ca-mini{border:0;background:transparent;padding:.1rem .2rem;color:#385b40;min-height:36px;cursor:pointer}
 #campori .ca-edit{border-top:1px solid var(--line);padding-top:.95rem;margin-top:1rem}
 #campori .ca-edit h3{font-size:1.07rem;font-weight:750;margin-bottom:.8rem}
@@ -91,7 +97,8 @@ body:has(#campori){margin:0;background:#f7f6ee;color:#1e2922}
  #campori .ca-heading{padding:1.5rem 0;gap:.65rem}
  #campori .ca-date{min-width:5.1rem;padding-left:.7rem}
  #campori .ca-date b{font-size:1.85rem}#campori .ca-date span{font-size:.78rem}
- #campori .ca-toplinks{gap:.6rem}#campori .ca-toplinks>a:first-child:not(:last-child){display:none}
+ #campori .ca-toplinks{flex-wrap:wrap;justify-content:flex-end;column-gap:.7rem;row-gap:0}
+ #campori .ca-toplinks a{padding:.35rem 0}
  #campori .ca-head-inner{min-height:58px}#campori .ca-brand{gap:.4rem}
  #campori .ca-tab{padding:.42rem .7rem}
  #campori .ca-row{padding:.75rem .8rem .75rem 1.05rem;gap:.5rem}

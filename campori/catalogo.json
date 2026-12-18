@@ -4,7 +4,7 @@
     "pontos": "Pontuação",
     "nos": "Nós e provas",
     "preparo": "Preparação",
-    "consultas": "Referências"
+    "consultas": "Manuais e boletins"
   },
   "groups": [
     {
@@ -145,7 +145,17 @@
       "id": "preparo/pasta-de-seguranca-documentos-em-ordem-alfabetica",
       "tab": "preparo",
       "name": "Pasta de segurança — documentos em ordem alfabética",
-      "notes": []
+      "notes": [],
+      "refs": [
+        [
+          "b3",
+          4
+        ],
+        [
+          "mo",
+          33
+        ]
+      ]
     },
     {
       "id": "preparo/transporte-equipe-e-material",
@@ -183,6 +193,18 @@
       "id": "nos/ensaios-para-a-arena",
       "tab": "nos",
       "name": "Ensaios para a Arena",
+      "notes": [],
+      "refs": [
+        [
+          "b2",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "consultas/documentos-usados-na-agenda",
+      "tab": "consultas",
+      "name": "Documentos oficiais",
       "notes": []
     },
     {
@@ -213,6 +235,16 @@
       "name": "Profissional de saúde — valores do item 11",
       "notes": [
         "A classificação é relativa ao clube com maior pontuação. Cinco estrelas a partir de 80% dessa pontuação, quatro de 60% a 79,9% e três abaixo de 60%. O resultado sai no SGC."
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ],
+        [
+          "mo",
+          15
+        ]
       ]
     },
     {
@@ -222,6 +254,16 @@
       "notes": [
         "Deixar a pasta com o segurança identificado no acampamento. A direção confere os oito itens abaixo. A DSA publica um valor único de 150 pontos para a pasta.",
         "Organizar os participantes em ordem alfabética. Para cada pessoa, agrupar ticket, cadastro, ficha médica, cópia da identificação e autorização aplicável."
+      ],
+      "refs": [
+        [
+          "mo",
+          33
+        ],
+        [
+          "b3",
+          4
+        ]
       ]
     },
     {
@@ -230,19 +272,37 @@
       "name": "Como o manual distribui os pontos",
       "notes": [
         "O quadro original soma 5.550 com os bônus. Os boletins posteriores anunciam bônus para ADRA e Bíblias para Angola. O teto geral atualizado depende de publicação da organização."
+      ],
+      "refs": [
+        [
+          "mo",
+          30
+        ]
       ]
     },
     {
       "id": "pontos/uniformes-60-pontos",
       "tab": "pontos",
       "name": "Uniformes — 60 pontos",
-      "notes": []
+      "notes": [],
+      "refs": [
+        [
+          "mo",
+          34
+        ]
+      ]
     },
     {
       "id": "pontos/acampamento-140-pontos",
       "tab": "pontos",
       "name": "Acampamento — 140 pontos",
-      "notes": []
+      "notes": [],
+      "refs": [
+        [
+          "mo",
+          34
+        ]
+      ]
     },
     {
       "id": "pontos/cozinha-50-pontos",
@@ -250,6 +310,12 @@
       "name": "Cozinha — 50 pontos",
       "notes": [
         "Quem utiliza o restaurante do Campori recebe automaticamente os 50 pontos dos itens 19 a 21. O extintor continua valendo os 5 pontos do item 14."
+      ],
+      "refs": [
+        [
+          "mo",
+          34
+        ]
       ]
     },
     {
@@ -259,6 +325,16 @@
       "notes": [
         "A USB faz as provas em 14/01. Cada evento vale 50 pontos na regra geral. Até seis contam nos 300 regulares. As participações excedentes entram como bônus. O Manual de Eventos garante pontuação de participação e descreve critérios técnicos, sem quantificar o mínimo recebido por desempenho em cada ficha.",
         "Para receber o troféu, o clube precisa participar de pelo menos cinco das oito atividades. A entrega acontece no palco de celebração ao terminar a participação do clube."
+      ],
+      "refs": [
+        [
+          "ev",
+          0
+        ],
+        [
+          "mo",
+          35
+        ]
       ]
     },
     {
@@ -267,13 +343,29 @@
       "name": "Impacto Barretos — 200 pontos",
       "notes": [
         "A pontuação publicada é do projeto. Os livros e o kit não têm valores avulsos informados. Apresentação até 8h35 na Portaria A, já considerando a antecedência. Saída às 8h45 e retorno ao parque às 12h30, com uniforme C."
+      ],
+      "refs": [
+        [
+          "mo",
+          35
+        ],
+        [
+          "b3",
+          14
+        ]
       ]
     },
     {
       "id": "pontos/presenca-e-disciplina-300-pontos-regulares-e-50-de-bonus",
       "tab": "pontos",
       "name": "Presença e disciplina — 300 pontos regulares e 50 de bônus",
-      "notes": []
+      "notes": [],
+      "refs": [
+        [
+          "mo",
+          35
+        ]
+      ]
     },
     {
       "id": "pontos/concursos-150-pontos",
@@ -281,13 +373,33 @@
       "name": "Concursos — 150 pontos",
       "notes": [
         "Em 16/01, no palco 2, a partir de 13h, apresentam-se os representantes escolhidos pelas Uniões para Oratória e Música. Assistir à final não confere os 50 pontos das eliminatórias."
+      ],
+      "refs": [
+        [
+          "mo",
+          35
+        ],
+        [
+          "mo",
+          36
+        ]
       ]
     },
     {
       "id": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "tab": "pontos",
       "name": "Cinco bônus do Manual de Orientações — 350 pontos",
-      "notes": []
+      "notes": [],
+      "refs": [
+        [
+          "mo",
+          36
+        ],
+        [
+          "mo",
+          37
+        ]
+      ]
     },
     {
       "id": "pontos/bonus-divulgados-depois-do-manual",
@@ -299,12 +411,6 @@
       "id": "pontos/situacoes-com-perda-de-pontos",
       "tab": "pontos",
       "name": "Situações com perda de pontos",
-      "notes": []
-    },
-    {
-      "id": "consultas/documentos-usados-na-agenda",
-      "tab": "consultas",
-      "name": "Documentos usados na agenda",
       "notes": []
     },
     {
@@ -330,7 +436,6 @@
       "group": "agenda/antes-da-viagem",
       "title": "Habilitar clube convidado",
       "detail": "Se houver vagas para um clube convidado do mesmo Campo, tratar com a ASP para habilitar a opção no Sistema de Gerenciamento de Clubes (SGC).",
-      "page": 1,
       "track": true,
       "when": "Até domingo, 20/12/2026",
       "schedule": [
@@ -343,7 +448,6 @@
       "group": "agenda/antes-da-viagem",
       "title": "Trocas livres no SGC",
       "detail": "O guia de inscrições prevê troca livre entre participantes regulares, mantendo a proporção de até 45% de diretoria e pelo menos 55% de desbravadores.",
-      "page": 1,
       "track": true,
       "when": "Até sexta, 25/12",
       "schedule": [
@@ -356,7 +460,6 @@
       "group": "agenda/antes-da-viagem",
       "title": "Trocas por cargo",
       "detail": "O guia especifica a troca entre pessoas do mesmo cargo e a manutenção da função do staff. Para a Ômega, o Boletim 3 confirma trocas de nomes até 11/01. A regra de mudança de cargo na semana final precisa ser conferida no SGC ou com a ASP.",
-      "page": 1,
       "track": true,
       "when": "De 26/12 a 04/01",
       "schedule": [
@@ -370,7 +473,6 @@
       "group": "agenda/antes-da-viagem",
       "title": "Pedido no Mercado do Campori",
       "detail": "Se forem comprar no Mercado do Campori, preencher a planilha, enviar pelo formulário o código do pedido e o total, e escolher dia e hora de retirada. O pagamento antecipado dá acesso à fila exclusiva.",
-      "page": 1,
       "track": true,
       "when": "Segunda, 28/12, até 17h",
       "url": "https://forms.gle/1R14uKhL4hC9Q2SH9",
@@ -384,7 +486,6 @@
       "group": "agenda/antes-da-viagem",
       "title": "Troca de nomes e saída de Paranaguá",
       "detail": "Último dia para troca de nomes da Ômega no SGC. Saída do Luzeiros de Paranaguá prevista para esse dia pelo clube. O horário de embarque é local e está a confirmar.",
-      "page": 1,
       "track": true,
       "when": "Segunda, 11/01/2027",
       "schedule": [
@@ -398,7 +499,6 @@
       "group": "agenda/terca-12-01-chegada-e-abertura",
       "title": "Entrada no parque e triagem",
       "detail": "Entrada dos clubes. A DSA cancelou a entrada antecipada. Colocar a sigla USB no para-brisa e seguir pela SP-326 para a Triagem 2, no lado norte. Com os documentos em mãos, seguir à portaria A, B, F ou G indicada pela triagem.",
-      "page": 1,
       "track": true,
       "when": "A partir de 0h",
       "schedule": [
@@ -411,7 +511,6 @@
       "group": "agenda/terca-12-01-chegada-e-abertura",
       "title": "Credenciamento e entrega das doações",
       "detail": "Na tenda da USB, retirar os crachás e kits. Entregar ali os livros missionários e o kit de higiene. As Bíblias para Angola têm outro posto de recebimento, dentro do Berrantão.",
-      "page": 1,
       "track": true,
       "when": "Após o desembarque",
       "schedule": [
@@ -424,7 +523,6 @@
       "group": "agenda/terca-12-01-chegada-e-abertura",
       "title": "Preparar o acampamento",
       "detail": "Deixar o acampamento pronto para a inspeção, organizar as unidades e instalar a cozinha. Direção e secretaria devem ter o aplicativo oficial para credenciamento e pontuação.",
-      "page": 1,
       "track": true,
       "when": "Antes da abertura",
       "schedule": [
@@ -437,7 +535,6 @@
       "group": "agenda/terca-12-01-chegada-e-abertura",
       "title": "Abertura da edição Ômega",
       "detail": "A cerimônia está prevista para 12/01. O boletim informa 20h para os programas noturnos em geral. O horário específico da abertura deve ser confirmado na programação oficial.",
-      "page": 1,
       "track": true,
       "when": "Abertura da Ômega",
       "schedule": [
@@ -451,7 +548,6 @@
       "group": "agenda/quarta-13-01-apresentacoes-e-inspecao",
       "title": "Inspeção do uniforme B/C",
       "detail": "Turno da USB na Arena. Apresentar 100% do clube com uniforme de campo ou do clube (B/C) para inspeção no setor inferior da lateral direita. A equipe de inspeção atende nesse turno, sem minuto individual divulgado.",
-      "page": 2,
       "track": true,
       "when": "9h às 12h",
       "schedule": [
@@ -464,7 +560,6 @@
       "group": "agenda/quarta-13-01-apresentacoes-e-inspecao",
       "title": "Bandas e Fanfarras",
       "detail": "Bandas e Fanfarras. Luzeiros do Sul na bateria B1, lateral direita, parte superior, sob os camarotes. Os lados seguem o mapa com o palco no alto.",
-      "page": 2,
       "track": true,
       "when": "11h06 às 11h12",
       "schedule": [
@@ -478,7 +573,6 @@
       "group": "agenda/quarta-13-01-apresentacoes-e-inspecao",
       "title": "Ordem Unida Criativa",
       "detail": "Ordem Unida Criativa. Luzeiros do Sul na bateria B2, lateral esquerda, sob os camarotes. Usar ao menos três comandos básicos e um mesmo tipo de uniforme em toda a equipe.",
-      "page": 2,
       "track": true,
       "when": "11h18 às 11h24",
       "schedule": [
@@ -492,7 +586,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Sempre no Alvo",
       "detail": "Memória bíblica, ideais das classes e desafios de pontaria com material recreativo do evento.",
-      "page": 2,
       "track": true,
       "when": "Limite de 8 min",
       "duration": "Até 8 minutos para toda a P1",
@@ -506,7 +599,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Sempre Rumo ao Alto",
       "detail": "Escalada. Um representante de cada classe e um integrante da diretoria. A meta indicada é cinco dos sete no topo.",
-      "page": 2,
       "track": true,
       "when": "Limite de 4 min",
       "duration": "Até 4 minutos para toda a P2",
@@ -520,7 +612,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Labirinto das Classes",
       "detail": "Três participantes procuram as esferas das classes. A pontuação máxima exige pelo menos cinco esferas.",
-      "page": 2,
       "track": true,
       "when": "Limite de 5 min",
       "duration": "Até 5 minutos para toda a P3",
@@ -534,7 +625,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Sempre Usando a Armadura",
       "detail": "Conhecimento do uniforme e das insígnias, com participação em equipe e atividade com o diretor.",
-      "page": 2,
       "track": true,
       "when": "Limite de 12 min",
       "duration": "Até 12 minutos para toda a P4",
@@ -548,7 +638,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Sempre Aguardando a Volta do Fiel e Verdadeiro",
       "detail": "Perguntas das classes, travessia e nós. Separar duas pessoas por classe para a etapa de nós.",
-      "page": 2,
       "track": true,
       "when": "Limite de 12 min",
       "duration": "Até 12 minutos para toda a P5",
@@ -562,7 +651,6 @@
       "group": "agenda/quinta-14-01-provas-do-manual-de-eventos",
       "title": "Sempre Superando Desafios",
       "detail": "Desafio do Cross e Desafio das Portas. O manual indica dupla contagem nesta parte para o troféu.",
-      "page": 2,
       "track": true,
       "when": "Limite de 10 + 10 min",
       "duration": "Até 10 minutos para o Cross e até 10 minutos para as Portas",
@@ -576,7 +664,6 @@
       "group": "agenda/sexta-15-01-impacto-barretos-e-investidura",
       "title": "Apresentação dos voluntários",
       "detail": "Apresentação dos voluntários na Portaria A. Este horário resulta da antecedência mínima de dez minutos pedida no Boletim 1, aplicada à saída das 8h45 do Boletim 3.",
-      "page": 3,
       "track": true,
       "when": "Até 8h35",
       "schedule": [
@@ -590,7 +677,6 @@
       "group": "agenda/sexta-15-01-impacto-barretos-e-investidura",
       "title": "Saída para o Impacto Barretos",
       "detail": "Saída para a distribuição de livros missionários, projeto atribuído à Associação Sul Paranaense. Usar uniforme C, de atividades do Campo. A escala da Feira de Saúde pode envolver profissionais da ASP que forem designados.",
-      "page": 3,
       "track": true,
       "when": "8h45",
       "schedule": [
@@ -603,7 +689,6 @@
       "group": "agenda/sexta-15-01-impacto-barretos-e-investidura",
       "title": "Retorno ao parque",
       "detail": "Chegada de volta ao parque, pela Portaria A. O horário publicado já é o de chegada.",
-      "page": 3,
       "track": true,
       "when": "12h30",
       "schedule": [
@@ -616,7 +701,6 @@
       "group": "agenda/sexta-15-01-impacto-barretos-e-investidura",
       "title": "Investidura de líderes",
       "detail": "Investidura de Líder, Líder Máster e Líder Máster Avançado. Para os participantes da cerimônia, uniforme A. Padrinho ou madrinha deve estar inscrito no Campori. O programa noturno tem início geral às 20h. O minuto da investidura dentro do programa fica a confirmar.",
-      "page": 3,
       "track": true,
       "when": "À noite",
       "schedule": [
@@ -630,7 +714,6 @@
       "group": "agenda/sabado-16-01-uniforme-de-gala-e-concursos",
       "title": "Gala no portal da USB · primeira janela",
       "detail": "Primeira janela de inspeção do uniforme oficial A no portal da USB. Apresentar 100% do clube com o uniforme completo conforme o Regulamento de Uniformes.",
-      "page": 3,
       "track": true,
       "when": "6h30 às 7h30",
       "schedule": [
@@ -643,7 +726,6 @@
       "group": "agenda/sabado-16-01-uniforme-de-gala-e-concursos",
       "title": "Escola Sabatina",
       "detail": "Escola Sabatina organizada em duplas de clubes. Levar a Bíblia e a Lição dos Juvenis. A referência geral para o culto matinal é 7h30. O horário separado da Escola Sabatina e o clube parceiro ficam a confirmar.",
-      "page": 3,
       "track": true,
       "when": "Pela manhã",
       "schedule": [
@@ -656,7 +738,6 @@
       "group": "agenda/sabado-16-01-uniforme-de-gala-e-concursos",
       "title": "Gala no portal da USB · segunda janela",
       "detail": "Segunda janela de atendimento para a mesma inspeção de gala, no portal da USB.",
-      "page": 3,
       "track": true,
       "when": "10h às 12h",
       "schedule": [
@@ -669,7 +750,6 @@
       "group": "agenda/sabado-16-01-uniforme-de-gala-e-concursos",
       "title": "Concursos de Oratória e Música",
       "detail": "Concursos de Oratória e Música no palco 2, para os representantes selecionados pelas Uniões. Oratória em duas faixas, de 10 a 12 e de 13 a 15 anos, com até cinco minutos. Música original, até quatro minutos, por desbravadores de 10 a 15 anos.",
-      "page": 3,
       "track": true,
       "when": "A partir das 13h",
       "schedule": [
@@ -682,7 +762,6 @@
       "group": "agenda/sabado-16-01-uniforme-de-gala-e-concursos",
       "title": "Atividade especial",
       "detail": "O Manual de Orientações também prevê uma atividade especial no sábado à tarde. A descrição e o horário de início ficam a confirmar com a organização.",
-      "page": 3,
       "track": true,
       "when": "À tarde",
       "schedule": [
@@ -695,7 +774,6 @@
       "group": "agenda/domingo-17-01-encerramento-da-omega",
       "title": "Encerramento em uniforme C",
       "detail": "Usar uniforme C. Participar até o fim da programação. O horário da cerimônia, a liberação do ônibus e a partida para Paranaguá ficam a confirmar.",
-      "page": 3,
       "track": true,
       "when": "No encerramento",
       "schedule": [
@@ -708,7 +786,6 @@
       "group": "agenda/domingo-17-01-encerramento-da-omega",
       "title": "Desmontagem e limpeza",
       "detail": "Limpar a área, desmontar e recolher o portal e levar os materiais. Devolver os vasilhames retirados mediante caução no ponto de retirada, ao lado do Mercado Central.",
-      "page": 3,
       "track": true,
       "when": "Na desmontagem",
       "schedule": [
@@ -721,7 +798,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Cultos e programas",
       "detail": "Horários gerais da programação. Cada pessoa leva sua Bíblia. A transmissão da edição Ômega terá cobertura ampliada.",
-      "page": 4,
       "track": true,
       "when": "7h30 de manhã e 20h à noite",
       "schedule": [
@@ -734,7 +810,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Day Pass",
       "detail": "Visitante vinculado a clube inscrito. O documento fica na entrada e é retirado na saída, até 18h. O clube responde pela permanência do visitante.",
-      "page": 4,
       "track": true,
       "when": "Qua. 13 a sex. 15/01, 8h às 18h",
       "schedule": [
@@ -747,7 +822,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Mercado do Campori",
       "detail": "Compra de mantimentos e retirada de pedidos antecipados no dia e horário escolhidos pelo clube.",
-      "page": 4,
       "track": true,
       "when": "Ter. 12 a qui. 14/01, 8h às 19h30",
       "schedule": [
@@ -760,7 +834,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Mercado do Campori",
       "detail": "Último horário publicado antes da reabertura no sábado à noite.",
-      "page": 4,
       "track": true,
       "when": "Sex. 15/01, 8h às 18h",
       "schedule": [
@@ -773,7 +846,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Mercado do Campori",
       "detail": "A janela termina à meia-noite, na virada para domingo.",
-      "page": 4,
       "track": true,
       "when": "Sáb. 16/01, 22h à 0h",
       "schedule": [
@@ -786,7 +858,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Mercado do Campori",
       "detail": "Atendimento no último dia da edição.",
-      "page": 4,
       "track": true,
       "when": "Dom. 17/01, 9h às 14h",
       "schedule": [
@@ -799,7 +870,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Ouvidoria e achados e perdidos",
       "detail": "A central fica no núcleo central do parque, com apoio nas áreas de acampamento. Levar achados à Ouvidoria.",
-      "page": 4,
       "track": true,
       "when": "Ter. a sáb., 8h às 23h. Dom., 8h às 12h",
       "schedule": [
@@ -812,7 +882,6 @@
       "group": "agenda/horarios-para-a-diretoria-e-as-familias",
       "title": "Saúde",
       "detail": "Há dez postos de atendimento e farmácia no parque. O clube leva sua própria caixa de primeiros socorros.",
-      "page": 4,
       "track": true,
       "when": "Hospital Geral, 24h",
       "schedule": [
@@ -825,8 +894,17 @@
       "group": "agenda/servicos-sem-horario-individual-publicado",
       "title": "Gás, água e gelo",
       "detail": "Venda ao lado do Mercado Central. Recarga P13 por R$ 115 e água de 20 litros por R$ 15. Sem vasilhame vazio para troca, há caução de R$ 150 e R$ 20, respectivamente. Gelo moído, 12,5 kg por R$ 17. Gelo em cubos, 5 kg por R$ 15.",
-      "page": 4,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "b3",
+          7
+        ],
+        [
+          "b3",
+          8
+        ]
+      ]
     },
     {
       "id": "p4-comunicacao",
@@ -834,8 +912,21 @@
       "group": "agenda/servicos-sem-horario-individual-publicado",
       "title": "Comunicação",
       "detail": "O aplicativo reúne avisos, pontuação e programação. A tradução simultânea usa rádio FM com fones. A oferta anunciada no estande da TIM é de R$ 50 por chip, com 30 GB.",
-      "page": 4,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "b3",
+          9
+        ],
+        [
+          "b3",
+          8
+        ],
+        [
+          "b2",
+          9
+        ]
+      ]
     },
     {
       "id": "p4-expo",
@@ -843,8 +934,17 @@
       "group": "agenda/servicos-sem-horario-individual-publicado",
       "title": "EXPO",
       "detail": "A Gripa Náutica terá barracas para reposição. O Boletim 2, pp. 10–11, traz o diretório de expositores comerciais, institucionais e de alimentação. A grade de cada estande é local.",
-      "page": 4,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "b3",
+          9
+        ],
+        [
+          "b2",
+          10
+        ]
+      ]
     },
     {
       "id": "p4-no-parque",
@@ -852,8 +952,17 @@
       "group": "agenda/servicos-sem-horario-individual-publicado",
       "title": "No parque",
       "detail": "Manter as unidades juntas, observar o toque de silêncio e identificar pertences com nome, clube e telefone. Passeios turísticos ficam para antes ou depois do Campori. Drones de participantes e clubes são proibidos.",
-      "page": 4,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          18
+        ],
+        [
+          "mo",
+          24
+        ]
+      ]
     },
     {
       "id": "p5-na-tenda-da-usb-na-chegada-livros-para-barretos",
@@ -861,7 +970,6 @@
       "group": "preparo/tres-entregas-para-o-clube",
       "title": "Na tenda da USB, na chegada — livros para Barretos",
       "detail": "Um livro missionário por pessoa inscrita. Deve ser novo, em português e corresponder ao título de 2027. Embalar e identificar o lote com Luzeiros do Sul, ASP e USB.",
-      "page": 5,
       "track": true,
       "schedule": [
         "entregas"
@@ -873,7 +981,6 @@
       "group": "preparo/tres-entregas-para-o-clube",
       "title": "Na tenda da USB, na chegada — kit de higiene",
       "detail": "Um kit completo por clube. Montar com escova e creme dental, sabonete em barra, shampoo, desodorante, papel higiênico (pacote de 2 ou 4 rolos), absorventes, pente ou escova, toalha de banho ou rosto e lenços umedecidos.",
-      "page": 5,
       "track": true,
       "schedule": [
         "entregas"
@@ -885,7 +992,6 @@
       "group": "preparo/tres-entregas-para-o-clube",
       "title": "No Berrantão, durante o evento — Bíblias para Lubango, Angola",
       "detail": "Cada desbravador é convidado a doar pelo menos uma Bíblia em português. Usadas são aceitas quando completas e em bom estado. Entregar o lote ao monitor para lançar os pontos. Quantidade igual ou superior ao total de inscritos dá 100 pontos bônus. Uma entrega menor dá 50.",
-      "page": 5,
       "track": true,
       "schedule": [
         "angola"
@@ -897,7 +1003,6 @@
       "group": "preparo/atividades-de-visitacao-e-servico",
       "title": "Antes da viagem e no estande da ADRA",
       "detail": "A direção cadastra o clube em www.adra-doar.org e guarda o código. Os participantes cumprem a trilha e registram a mobilização de recursos em favor da Casa de Apoio de Barretos. No Campori, levar o código ao estande, validar os registros e retirar os emblemas dos habilitados. O projeto vale 100 pontos bônus.",
-      "page": 5,
       "track": true,
       "schedule": [
         "adra",
@@ -910,7 +1015,6 @@
       "group": "preparo/atividades-de-visitacao-e-servico",
       "title": "No dia da União no carrossel",
       "detail": "Serviço Comunitário no estande da ADRA. Acampamento Seguro no estande da SPA, no Berrantão. Inteligência Artificial e Cibersegurança, lançadas no evento, no estande da IATEC, também no Berrantão. Consultar a hora de cada turma no local ou no aplicativo.",
-      "page": 5,
       "track": true,
       "schedule": [
         "especialidades"
@@ -922,7 +1026,6 @@
       "group": "preparo/atividades-de-visitacao-e-servico",
       "title": "Planetário",
       "detail": "A Orion Planetários oferece sessões com ingresso na Praça dos Desbravadores e a possibilidade de concluir Astronomia. Acompanhar a divulgação das sessões. O Boletim 1 informa o contato (19) 97147-9483.",
-      "page": 5,
       "track": true,
       "schedule": [
         "planetario"
@@ -934,7 +1037,6 @@
       "group": "preparo/atividades-de-visitacao-e-servico",
       "title": "Museus e Túnel do Tempo",
       "detail": "Programar a visita do clube no carrossel e registrar a participação. O manual atribui 100 pontos ao conjunto das visitas. O horário individual do Luzeiros não consta das publicações consultadas.",
-      "page": 5,
       "track": true,
       "schedule": [
         "visitas"
@@ -946,7 +1048,6 @@
       "group": "preparo/atividades-de-visitacao-e-servico",
       "title": "Batismo e pin da Escola Sabatina",
       "detail": "O batismo tem agenda própria a confirmar. Pais previamente inscritos pelo Campo têm acesso à cerimônia por até duas horas, com controle na Secretaria-Geral. Nos estandes participantes, apresentar a lição para receber o pin da Escola Sabatina por ordem de chegada, enquanto houver estoque.",
-      "page": 5,
       "track": true,
       "schedule": [
         "batismo"
@@ -958,7 +1059,6 @@
       "group": "preparo/pasta-de-seguranca-documentos-em-ordem-alfabetica",
       "title": "Por participante",
       "detail": "Juntar, nesta ordem, o ticket do SGC, a ficha de cadastro, a ficha médica, a cópia da identificação e a autorização dos responsáveis, quando aplicável. Completar o conjunto de uma pessoa antes de iniciar o próximo e colher as assinaturas exigidas.",
-      "page": 6,
       "track": true,
       "schedule": [
         "pasta"
@@ -970,7 +1070,6 @@
       "group": "preparo/pasta-de-seguranca-documentos-em-ordem-alfabetica",
       "title": "Identificação e autorizações",
       "detail": "Para a conferência na entrada, o Boletim 3 aceita documento oficial com foto original ou cópia autenticada. Para a pasta, a p. 4 especifica original e cópia. Todo menor leva autorização dos responsáveis com firma reconhecida. O boletim admite assinatura eletrônica Gov.br para “maiores de 16 anos”, conforme sua redação.",
-      "page": 6,
       "track": true,
       "schedule": [
         "pasta"
@@ -982,10 +1081,19 @@
       "group": "preparo/pasta-de-seguranca-documentos-em-ordem-alfabetica",
       "title": "Documentos do grupo",
       "detail": "Relação de passageiros com nome completo, nascimento, RG, CPF e contato de emergência. Incluir declaração de responsabilidade assinada (modelo no Manual, p. 41), cópia do contrato do ônibus, nome e telefone dos motoristas e cópia das CNHs.",
-      "page": 6,
       "track": true,
       "schedule": [
         "pasta"
+      ],
+      "refs": [
+        [
+          "mo",
+          41
+        ],
+        [
+          "b3",
+          4
+        ]
       ]
     },
     {
@@ -994,7 +1102,6 @@
       "group": "preparo/pasta-de-seguranca-documentos-em-ordem-alfabetica",
       "title": "Quem guarda",
       "detail": "O segurança identificado do clube mantém a pasta disponível no acampamento para a equipe de inspeção. As comprovações dos requisitos anuais são lançadas no SGC.",
-      "page": 6,
       "track": true,
       "schedule": [
         "pasta"
@@ -1006,10 +1113,19 @@
       "group": "preparo/transporte-equipe-e-material",
       "title": "Antes da saída",
       "detail": "Conferir as inscrições, fichas médicas e cobertura do seguro anual 2026/2027. Para filhos da diretoria menores de dez anos, providenciar o seguro de excursão à parte e juntar o comprovante. O itinerário deve ter aprovação da comissão da igreja. O Boletim 1 recomenda conferir a carteira de vacinação pelo menos 30 dias antes da viagem e levá-la, física ou digital.",
-      "page": 6,
       "track": true,
       "schedule": [
         "partida"
+      ],
+      "refs": [
+        [
+          "mo",
+          16
+        ],
+        [
+          "mo",
+          28
+        ]
       ]
     },
     {
@@ -1018,8 +1134,13 @@
       "group": "preparo/transporte-equipe-e-material",
       "title": "Com a empresa de ônibus",
       "detail": "Conferir documentação, assistência na rota, disponibilidade dos motoristas, hospedagem, pedágios e seguro. O Manual pede prever 50 km adicionais para traslados. Motoristas ficam hospedados fora do acampamento e os ônibus têm estacionamento externo.",
-      "page": 6,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          28
+        ]
+      ]
     },
     {
       "id": "p6-direcao-e-conselheiros",
@@ -1027,8 +1148,17 @@
       "group": "preparo/transporte-equipe-e-material",
       "title": "Direção e conselheiros",
       "detail": "Consultar o aplicativo e o SGC. Levar bandeiras do clube, dos Desbravadores e do país, bandeirins das unidades, banquinhos, materiais de acampamento, reserva de água e caixa de primeiros socorros proporcional ao grupo.",
-      "page": 6,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          22
+        ],
+        [
+          "mo",
+          23
+        ]
+      ]
     },
     {
       "id": "p6-cada-participante",
@@ -1036,8 +1166,17 @@
       "group": "preparo/transporte-equipe-e-material",
       "title": "Cada participante",
       "detail": "Bíblia para uso pessoal e nos cultos, Lição dos Juvenis, documento, uniformes A, B e C conforme a agenda, capa de chuva, boné, protetor solar e caneta. Quem precisar de tradução deve levar rádio FM portátil com fones. Identificar mochilas, garrafas e roupas.",
-      "page": 6,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          23
+        ],
+        [
+          "b3",
+          9
+        ]
+      ]
     },
     {
       "id": "p6-escalas-internas",
@@ -1045,7 +1184,6 @@
       "group": "preparo/transporte-equipe-e-material",
       "title": "Escalas internas",
       "detail": "Confirmar quem cuidará da segurança do acampamento, cozinha e unidades quando a delegação do Impacto sair. Profissionais de saúde inscritos atendem o clube e seus turnos no posto da União. Profissional de segurança pública inscrito para o bônus deve cumprir a escala da organização.",
-      "page": 6,
       "track": true,
       "schedule": [
         "impacto-ida",
@@ -1058,7 +1196,6 @@
       "group": "preparo/area-do-luzeiros",
       "title": "Local e recebimento",
       "detail": "A ASP distribui os lotes entre os clubes a partir da área da USB. Confirmar a posição do Luzeiros com o Campo. O clube recebe seus próprios materiais e encomendas e os leva até o lote.",
-      "page": 7,
       "track": true,
       "schedule": [
         "entrada"
@@ -1070,7 +1207,6 @@
       "group": "preparo/area-do-luzeiros",
       "title": "Portal e bandeiras",
       "detail": "Montar portal reciclável com até 3 m de altura, identificando clube, cidade, estado, país, Associação e União. Fixar corretamente as bandeiras dos Desbravadores e do clube. O concurso de portal também avalia a criatividade, o tema, a estética e a complexidade.",
-      "page": 7,
       "track": true,
       "schedule": [
         "acampamento"
@@ -1082,7 +1218,6 @@
       "group": "preparo/area-do-luzeiros",
       "title": "Organização",
       "detail": "Demarcar a área, identificar as unidades, alinhar barracas e sinalizar cordas. Separar local para sapatos, roupa molhada e lixo. Deixar água para beber, banquinhos para todos e caixa de primeiros socorros. Evitar buracos e ligações elétricas irregulares.",
-      "page": 7,
       "track": true,
       "schedule": [
         "acampamento"
@@ -1093,11 +1228,16 @@
       "task": "p7-itens-de-inspecao",
       "group": "preparo/area-do-luzeiros",
       "title": "Itens de inspeção",
-      "detail": "Expor fotos da história do clube em cópias, quadro de nós de Amigo a Guia (5 pontos, ver p. 9) e dois móveis de pioneiria (5 pontos pelo par). Manter uma Bíblia visível sobre cada colchão e proteger colchões e mochilas da chuva. A equipe avalia ordem, higiene e limpeza durante o acampamento e na saída.",
-      "page": 7,
+      "detail": "Expor fotos da história do clube em cópias, quadro de nós de Amigo a Guia (5 pontos, Manual de Orientações, p. 34) e dois móveis de pioneiria (5 pontos pelo par). Manter uma Bíblia visível sobre cada colchão e proteger colchões e mochilas da chuva. A equipe avalia ordem, higiene e limpeza durante o acampamento e na saída.",
       "track": true,
       "schedule": [
         "acampamento"
+      ],
+      "refs": [
+        [
+          "mo",
+          34
+        ]
       ]
     },
     {
@@ -1106,10 +1246,19 @@
       "group": "preparo/cozinha-propria-ou-restaurante",
       "title": "Área e tendas",
       "detail": "Os 10 × 10 m aparecem na seção de cozinha do Manual, p. 26. A demarcação efetiva cabe ao Campo. Tenda maior que 5 × 5 m ou instalação conjunta de duas ou mais de 5 × 5 m exige ART, na cozinha ou no acampamento. O Manual cita 2 m entre tendas em geral e 3 m entre duas de 5 × 5 m na cozinha de clube grande.",
-      "page": 7,
       "track": true,
       "schedule": [
         "montagem"
+      ],
+      "refs": [
+        [
+          "mo",
+          26
+        ],
+        [
+          "b1",
+          6
+        ]
       ]
     },
     {
@@ -1118,7 +1267,6 @@
       "group": "preparo/cozinha-propria-ou-restaurante",
       "title": "Estrutura e energia",
       "detail": "Conferir os documentos que se aplicam à estrutura maior, incluindo laudos, ART e contrato de locação quando houver. Na cozinha, a rede é de 220 V, com duas tomadas de uso geral e duas lâmpadas de 26 W ou equivalentes. Levar extensão de pelo menos 30 m com três pinos. Micro-ondas, forno elétrico e demais aparelhos resistivos são vedados.",
-      "page": 7,
       "track": true,
       "schedule": [
         "cozinha"
@@ -1130,7 +1278,6 @@
       "group": "preparo/cozinha-propria-ou-restaurante",
       "title": "Inspeção na cozinha",
       "detail": "Instalar ali o extintor de pó. Conferir fogão, botijão e instalações elétricas. Expor o cardápio ovolactovegetariano, usar roupa de cozinha e touca e separar resíduos secos e orgânicos. A caixa de primeiros socorros do clube vale 10 pontos.",
-      "page": 7,
       "track": true,
       "schedule": [
         "cozinha"
@@ -1142,8 +1289,21 @@
       "group": "preparo/cozinha-propria-ou-restaurante",
       "title": "Alimentação",
       "detail": "O Manual permite cozinha compartilhada por até três clubes. A venda de refeições por clubes e a entrega por cozinhas não credenciadas são proibidas. Clubes que optaram por restaurante oficial recebem automaticamente os 50 pontos da inspeção da cozinha. O bônus de 50 pontos pela opção registrada no ranking é outro item.",
-      "page": 7,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          26
+        ],
+        [
+          "mo",
+          27
+        ],
+        [
+          "mo",
+          34
+        ]
+      ]
     },
     {
       "id": "p7-ao-desmontar",
@@ -1151,7 +1311,6 @@
       "group": "preparo/cozinha-propria-ou-restaurante",
       "title": "Ao desmontar",
       "detail": "A limpeza final da área vale 25 pontos. Na Ômega, desmontar e retirar também o portal que tenha sido compartilhado com clube da Alpha.",
-      "page": 7,
       "track": true,
       "schedule": [
         "limpeza"
@@ -1163,7 +1322,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Amigo, 10 anos",
       "detail": "Daniel 1:8 e Mateus 7:12.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1176,7 +1334,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Companheiro, 11 anos",
       "detail": "Voto do Desbravador e 1 Coríntios 9:24–27.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1189,7 +1346,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Pesquisador, 12 anos",
       "detail": "Lei do Desbravador.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1202,7 +1358,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Pioneiro, 13 anos",
       "detail": "Alvo, Lema e as bem-aventuranças de Mateus 5:3–10.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1215,7 +1370,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Excursionista, 14 anos",
       "detail": "Nomes dos doze apóstolos e fruto do Espírito, em Gálatas 5:22–23.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1228,7 +1382,6 @@
       "group": "nos/sempre-no-alvo-um-representante-por-classe",
       "title": "Guia, 15 anos",
       "detail": "Três mensagens angélicas de Apocalipse 14 e as sete igrejas do Apocalipse, em ordem.",
-      "page": 8,
       "track": true,
       "duration": "Até 8 minutos para toda a P1",
       "schedule": [
@@ -1241,7 +1394,6 @@
       "group": "nos/como-montar-as-outras-equipes",
       "title": "Rumo ao Alto e Labirinto",
       "detail": "Para a escalada, preparar seis desbravadores, um por classe, e um membro da diretoria maior de 16 anos. No labirinto, são três participantes e seis esferas das classes.",
-      "page": 8,
       "track": true,
       "schedule": [
         "provas"
@@ -1253,7 +1405,6 @@
       "group": "nos/como-montar-as-outras-equipes",
       "title": "Usando a Armadura",
       "detail": "A ficha descreve um desbravador na cadeirinha e os outros onze no trabalho em equipe. Revisar a identificação e a posição das insígnias. O diretor participa da etapa final.",
-      "page": 8,
       "track": true,
       "schedule": [
         "provas"
@@ -1264,8 +1415,7 @@
       "task": "p8-aguardando-a-volta-do-fiel-e-verdadeiro",
       "group": "nos/como-montar-as-outras-equipes",
       "title": "Aguardando a Volta do Fiel e Verdadeiro",
-      "detail": "Revisar perguntas das classes e os nós direito, lais de guia, pescador, simples e oito. Na etapa de nós, cada participante trabalha de olhos vendados. A p. 9 traz a lista por classe para a exposição e os cinco nós do sorteio.",
-      "page": 8,
+      "detail": "Revisar perguntas das classes e os nós direito, lais de guia, pescador, simples e oito. Na etapa de nós, cada participante trabalha de olhos vendados. Consulte a aba Nós e provas para preparar os cinco nós do sorteio e o quadro das classes.",
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -1278,7 +1428,6 @@
       "group": "nos/como-montar-as-outras-equipes",
       "title": "Superando Desafios",
       "detail": "Até 59 inscritos, preparar 18 participantes. De 60 a 90, preparar 36. Acima de 90, preparar 56. As categorias são de 10 a 12 anos, de 13 a 15 e de 16 anos ou mais.",
-      "page": 8,
       "track": true,
       "duration": "Até 10 minutos para o Cross e até 10 minutos para as Portas",
       "schedule": [
@@ -1291,7 +1440,6 @@
       "group": "nos/como-montar-as-outras-equipes",
       "title": "Cross e Portas",
       "detail": "O Cross reúne cinco obstáculos cooperativos. Na outra parte, a equipe escolhe uma porta pela ordem de chegada. As seis opções são cavalo com amarras, vestir o desbravador, nós e amarras, arrumar a mochila, primeiros socorros e hasteamento de bandeiras.",
-      "page": 8,
       "track": true,
       "duration": "Até 10 minutos para o Cross e até 10 minutos para as Portas",
       "schedule": [
@@ -1304,7 +1452,6 @@
       "group": "nos/ensaios-para-a-arena",
       "title": "Ensaio da fanfarra",
       "detail": "Para a fanfarra, ensaiar entradas e cortes, afinação, cadência, alinhamento e evolução. O Boletim 2 pede repertório sem estilos populares.",
-      "page": 8,
       "track": true,
       "schedule": [
         "ensaios",
@@ -1317,7 +1464,6 @@
       "group": "nos/ensaios-para-a-arena",
       "title": "Ensaio da Ordem Unida",
       "detail": "Na Ordem Unida, ensaiar os comandos com o grupo sincronizado e escolher um único uniforme para a apresentação. A escala do Luzeiros está na agenda de quarta.",
-      "page": 8,
       "track": true,
       "schedule": [
         "ensaios",
@@ -1330,7 +1476,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Amigo, 10 anos",
       "detail": "Fazer e explicar o uso de 14 nós. Catau, cego, cirurgião, direito, escota, fateixa, nó de gancho, lais de guia, lais de guia duplo, ordinário, pescador, simples, volta da ribeira e volta do fiel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -1343,7 +1488,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Companheiro, 11 anos",
       "detail": "Aprender ou revisar 9 nós. Caminhoneiro, direito, duplo, escota, lais de guia, oito, simples, volta do fiel e volta do salteador. Na avançada Companheiro de Excursionismo, o item 10 pede um quadro com 15 nós diferentes.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -1356,7 +1500,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Pesquisador, 12 anos",
       "detail": "A regular permite optar por Acampamento III ou Primeiros Socorros – Básico. Na avançada Pesquisador de Campo e Bosque, o item 8 pede quatro amarras e um móvel. O caderno ilustra as amarras quadrada, diagonal, circular e contínua.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -1369,7 +1512,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Pioneiro, 13 anos",
       "detail": "Em Resgate Básico, demonstrar ao menos três nós para unir cordas, um para encurtar e um para envolver uma pessoa em resgate. Para ilustrar no quadro, exemplos são escota, pescador e ordinário (união), catau (encurtamento) e lais de guia (laçada).",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pioneiro-e-pioneiro-de-novas-fronteiras/",
       "schedule": [
@@ -1382,7 +1524,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Excursionista, 14 anos",
       "detail": "A regular pede Pioneirias. A especialidade trabalha as amarras quadrada, diagonal, paralela (ou redonda) e contínua. Na avançada Excursionista na Mata, a unidade constrói um móvel e um portal.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -1395,7 +1536,6 @@
       "group": "nos/quadro-de-nos-por-classe",
       "title": "Guia, 15 anos",
       "detail": "O item VIII.3 pede construir e usar um móvel em tamanho real com nós e amarras, sem indicar nomes específicos. No quadro, a unidade pode identificar as amarras que usou no próprio móvel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/guia-e-guia-de-exploracao/",
       "schedule": [
@@ -1408,7 +1548,6 @@
       "group": "nos/nos-da-prova-em-14-01",
       "title": "P5 — Sempre Aguardando a Volta do Fiel e Verdadeiro",
       "detail": "Dois desbravadores de cada classe, 12 no total. Cada um faz um nó de olhos vendados. Todas as classes treinam os cinco nós do sorteio. A lista inclui direito, lais de guia, pescador, simples e oito. O valor é o da prova.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -1421,7 +1560,6 @@
       "group": "nos/nos-da-prova-em-14-01",
       "title": "P6 — Desafio das Portas",
       "detail": "Se a equipe escolher a porta Nós e Amarras, fará uma sequência de nós e terminará com o lais de guia. A ficha identifica apenas o nó final.",
-      "page": 9,
       "track": true,
       "duration": "Até 10 minutos nesta etapa da P6",
       "schedule": [
@@ -1434,7 +1572,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "26/08 e 30/10/2025",
       "detail": "Divulgação de valores e prazos e lançamento do Manual de Orientações. A edição atualizada consultada tem data de 05/11/2025.",
-      "page": 10,
       "track": false,
       "schedule": [
         "lancamento-calendario"
@@ -1446,7 +1583,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "02/02 a 02/03/2026",
       "detail": "Cadastro de interessados em vendas e exposições. De 02/03 a 02/04, as Uniões incluíram os clubes no sistema. O guia de inscrições foi previsto para 12/03.",
-      "page": 10,
       "track": false,
       "schedule": [
         "expositores",
@@ -1459,7 +1595,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "Abril",
       "detail": "Inscrições da USB na Ômega em 27 e 28/04. O outro grupo de Uniões da Ômega teve 29 e 30/04. Na Alpha, as janelas correspondentes foram 13–14 e 15–16/04. Para clubes brasileiros, o manual previa pagamento do boleto em até 24 horas após emissão.",
-      "page": 10,
       "track": false,
       "schedule": [
         "inscricao-usb"
@@ -1471,7 +1606,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "Maio",
       "detail": "06/05, ajustes com as Uniões. De 11 a 14/05, acertos finais. Em 25 e 26/05, inscrição de staffs e OYiMs. Em 27 e 28/05, administradores, departamentais, pastores e familiares, pelos Campos e Uniões.",
-      "page": 10,
       "track": false,
       "schedule": [
         "ajustes-maio",
@@ -1484,7 +1618,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "Junho",
       "detail": "De 15 a 30/06, inscrição de delegações internacionais. Em 19/06, data prevista para a música tema. Em 30/06, data de referência para a idade dos desbravadores inscritos (10 a 15 anos).",
-      "page": 10,
       "track": false,
       "schedule": [
         "junho"
@@ -1496,7 +1629,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "Julho",
       "detail": "Em 01/07, início da infraestrutura e da inserção de nomes no SGC. O guia reservou de 01/07 a 30/09 para cadastrar os regulares. O calendário previa o Manual de Eventos em 17/07, e o portal da DSA registra sua publicação em 14/08. Boletim 1 datado de 19/07.",
-      "page": 10,
       "track": false,
       "schedule": [
         "julho",
@@ -1509,7 +1641,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "20 a 30/07",
       "detail": "Inscrições de Fanfarra e Ordem Unida pelo SGC. Até 30/07, opção por restaurante oficial no ranking, item E03-03 — Cocina/Restaurante, conforme o prazo atualizado do Boletim 1.",
-      "page": 10,
       "track": false,
       "schedule": [
         "provas-inscricao",
@@ -1522,7 +1653,6 @@
       "group": "consultas/de-2025-a-agosto-de-2026",
       "title": "23 a 25/08",
       "detail": "Pedidos extras de troféu miniatura (R$ 70), troféu oficial (R$ 250) e trunfo (R$ 6). O pedido extra era opcional.",
-      "page": 10,
       "track": false,
       "schedule": [
         "extras"
@@ -1534,7 +1664,6 @@
       "group": "consultas/de-setembro-a-dezembro-de-2026",
       "title": "13 a 19/09",
       "detail": "Semana do Lenço e programação do Dia Mundial dos Desbravadores. Em setembro, o mapa das áreas seguiu para as Uniões.",
-      "page": 10,
       "track": false,
       "schedule": [
         "lenco",
@@ -1547,7 +1676,6 @@
       "group": "consultas/de-setembro-a-dezembro-de-2026",
       "title": "Outubro",
       "detail": "A partir de 01/10, fase de troca de regulares no SGC. Até 15/10, envio do cartão virtual de Líder Máster Avançado à DSA. Até 30/10, informar batismos e concluir a meta do curso de leitura. Boletim 2 datado de 29/10.",
-      "page": 10,
       "track": false,
       "schedule": [
         "investidura-envio",
@@ -1560,7 +1688,6 @@
       "group": "consultas/de-setembro-a-dezembro-de-2026",
       "title": "Novembro",
       "detail": "Até 10/11, lista de investidura enviada pelas Uniões. Até 19/11, candidatos ao batismo enviaram dados e ficha ao Campo, com autorização para menores. Até 30/11, inscrição dos pais dos batizandos e envio dos representantes da União para Oratória e Música. Em 30/11, às 10h, reunião dos departamentais.",
-      "page": 10,
       "track": false,
       "schedule": [
         "investidura-lista",
@@ -1574,7 +1701,6 @@
       "group": "consultas/de-setembro-a-dezembro-de-2026",
       "title": "Dezembro",
       "detail": "01/12, às 20h, reunião dos diretores do Brasil. 03/12, às 21h, reunião dos diretores dos países hispanos. De 03 a 10/12, compra de Day Pass pelo clube inscrito, a R$ 185 por visitante/dia. 04/12, data prevista para o Guia de Informações, Regras e Procedimentos. 10/12, às 20h, reunião dos staffs. Boletim 3 datado de 13/12.",
-      "page": 10,
       "track": false,
       "schedule": [
         "diretores",
@@ -1590,11 +1716,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "01. Dia Mundial",
       "detail": "Programa do Dia Mundial dos Desbravadores realizado na igreja.",
-      "page": 11,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "mundial"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1603,11 +1734,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "02. Classe bíblica",
       "detail": "Encontros semanais de maio a setembro para desbravadores e adultos, batizados ou não.",
-      "page": 11,
       "track": true,
       "points": "350 pts",
       "schedule": [
         "classe-biblica"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1616,11 +1752,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "03. Planejamento anual",
       "detail": "Uma página por trimestre, no mínimo. Incluir atividades, responsáveis, locais e data do voto da comissão da igreja e cadastrar no SGC.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1629,11 +1770,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "04. Ranking do Campo",
       "detail": "Ranking da Associação/Missão preenchido no SGC.",
-      "page": 11,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1642,11 +1788,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "05. Reuniões de pais",
       "detail": "Pelo menos duas durante o ano.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1655,11 +1806,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "06. Reuniões do clube",
       "detail": "Pelo menos três por mês.",
-      "page": 11,
       "track": true,
       "points": "70 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1668,11 +1824,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "07. Visita do Regional",
       "detail": "Registrar a visita do Regional ao clube.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1681,11 +1842,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "08. Visita do pastor",
       "detail": "Registrar a visita do pastor distrital ao clube.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1694,11 +1860,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "09. Visita do ancião",
       "detail": "Registrar a visita de um ancião da igreja.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1707,11 +1878,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "10. Ano Bíblico",
       "detail": "Pelo menos 50% do clube em dia até 30/11 com o Ano Bíblico do Desbravador ou Juvenil.",
-      "page": 11,
       "track": true,
       "points": "200 pts",
       "schedule": [
         "trinta-nov"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1720,11 +1896,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "11. Profissional de saúde",
       "detail": "Médico 400, enfermeiro 300, técnico/auxiliar de enfermagem 250, fisioterapeuta/dentista/psicólogo 200. Cumprir os turnos no posto da União.",
-      "page": 11,
       "track": true,
       "points": "Até 400 pts",
       "schedule": [
         "escala-saude"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1733,11 +1914,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "12. Batismo da Primavera",
       "detail": "Participar com desbravadores ou pais batizados e informar a quantidade até 30/10.",
-      "page": 11,
       "track": true,
       "points": "350 pts",
       "schedule": [
         "trinta-out"
+      ],
+      "refs": [
+        [
+          "mo",
+          31
+        ]
       ]
     },
     {
@@ -1746,11 +1932,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "13. Curso de leitura",
       "detail": "Pelo menos 40% do clube com o livro concluído até 30/10.",
-      "page": 11,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "trinta-out"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1759,11 +1950,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "14. Clube na igreja",
       "detail": "Ir uniformizado a pelo menos três entre Semana Santa, Impacto Esperança, Semana da Família, Semana Jovem, Semana da Esperança, Voz do Juvenil e Evangelismo Público.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1772,11 +1968,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "15. Projetos comunitários",
       "detail": "Clube uniformizado em dois projetos, como Quebrando o Silêncio, visitas comunitárias, plantio ou limpeza de espaços públicos.",
-      "page": 11,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1785,11 +1986,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "16. Visitas especiais",
       "detail": "Pelo menos duas visitas a autoridades ou instituições locais.",
-      "page": 12,
       "track": true,
       "points": "80 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1798,11 +2004,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "17. Acampamento",
       "detail": "Acampamento de fim de semana para concluir requisitos das classes.",
-      "page": 12,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1811,11 +2022,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "18. Classes regulares",
       "detail": "Pelo menos 70% do clube investido e registrado até 30/11.",
-      "page": 12,
       "track": true,
       "points": "150 pts",
       "schedule": [
         "trinta-nov"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1824,11 +2040,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "19. Classes avançadas",
       "detail": "30% do clube investido e registrado até 30/11.",
-      "page": 12,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "trinta-nov"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1837,11 +2058,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "20. Especialidades",
       "detail": "70% do clube condecorado em pelo menos quatro especialidades e registrado até 30/11.",
-      "page": 12,
       "track": true,
       "points": "150 pts",
       "schedule": [
         "trinta-nov"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1850,11 +2076,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "21. Fanfarra ou Ordem Unida",
       "detail": "Fanfarra com 20 instrumentos, no mínimo, ou apresentação pública de Ordem Unida Criativa com pelo menos duas unidades.",
-      "page": 12,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1863,11 +2094,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "22. História do clube",
       "detail": "Registrar data, local, fundadores, número inicial de membros, períodos de atividade, ações, Camporis, fotos, relato de um pioneiro e documentos existentes. Expor no Dia Mundial.",
-      "page": 12,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "mundial"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1876,11 +2112,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "23. Mordomia",
       "detail": "Cada desbravador com a especialidade de Mordomia concluída até 30/11.",
-      "page": 12,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "trinta-nov"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1889,11 +2130,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "24. Desbravador por um dia",
       "detail": "Clube uniformizado faz exposição pública das atividades durante uma manhã ou tarde.",
-      "page": 12,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1902,11 +2148,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "25. Semana do Lenço",
       "detail": "Usar o lenço nas atividades diárias de 13 a 19/09.",
-      "page": 12,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "lenco"
+      ],
+      "refs": [
+        [
+          "mo",
+          32
+        ]
       ]
     },
     {
@@ -1915,11 +2166,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "26. Resgate de Lenço",
       "detail": "Realizar um projeto de reaproximação de ex-adventistas que foram desbravadores ou aventureiros.",
-      "page": 12,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          33
+        ]
       ]
     },
     {
@@ -1928,11 +2184,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "27. Clube Pioneiro",
       "detail": "Visitar outra igreja ou grupo e ajudar a fundar ou reabrir um clube.",
-      "page": 12,
       "track": true,
       "points": "150 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          33
+        ]
       ]
     },
     {
@@ -1941,11 +2202,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "28. Seguro SPA",
       "detail": "Todos os participantes com o seguro anual.",
-      "page": 12,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          33
+        ]
       ]
     },
     {
@@ -1954,11 +2220,16 @@
       "group": "pontos/requisitos-anuais-no-sgc",
       "title": "29. Clube cinco estrelas",
       "detail": "Avaliação do clube no ranking de 2026 do SGC.",
-      "page": 12,
       "track": true,
       "points": "400 pts",
       "schedule": [
         "ano-sgc"
+      ],
+      "refs": [
+        [
+          "mo",
+          33
+        ]
       ]
     },
     {
@@ -1967,7 +2238,6 @@
       "group": "pontos/profissional-de-saude-valores-do-item-11",
       "title": "Médico",
       "detail": "Valor do item 11 do SGC para esta categoria ao cumprir a escala no posto da União.",
-      "page": 12,
       "track": false,
       "points": "400 pts",
       "schedule": [
@@ -1980,7 +2250,6 @@
       "group": "pontos/profissional-de-saude-valores-do-item-11",
       "title": "Enfermeiro",
       "detail": "Valor do item 11 do SGC para esta categoria ao cumprir a escala no posto da União.",
-      "page": 12,
       "track": false,
       "points": "300 pts",
       "schedule": [
@@ -1993,7 +2262,6 @@
       "group": "pontos/profissional-de-saude-valores-do-item-11",
       "title": "Técnico ou auxiliar de enfermagem",
       "detail": "Valor do item 11 do SGC para esta categoria ao cumprir a escala no posto da União.",
-      "page": 12,
       "track": false,
       "points": "250 pts",
       "schedule": [
@@ -2006,7 +2274,6 @@
       "group": "pontos/profissional-de-saude-valores-do-item-11",
       "title": "Fisioterapeuta, dentista ou psicólogo",
       "detail": "Valor do item 11 do SGC para esta categoria ao cumprir a escala no posto da União.",
-      "page": 12,
       "track": false,
       "points": "200 pts",
       "schedule": [
@@ -2019,7 +2286,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "1. Lista de passageiros",
       "detail": "Nome completo, nascimento, RG, CPF e contato de emergência de cada passageiro.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2031,10 +2297,15 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "2. Declaração do clube",
       "detail": "Declaração de responsabilidade assinada. Modelo no Manual de Orientações, p. 41.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
+      ],
+      "refs": [
+        [
+          "mo",
+          41
+        ]
       ]
     },
     {
@@ -2043,7 +2314,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "3. Ticket do SGC",
       "detail": "Um comprovante individual de inscrição para cada participante.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2055,7 +2325,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "4. Cadastro e ficha médica",
       "detail": "As duas fichas emitidas pelo SGC para cada participante, com as assinaturas exigidas.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2067,7 +2336,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "5. Identificação",
       "detail": "O Boletim 3, p. 4, pede original e cópia. Para a conferência na entrada, a p. 7 aceita documento oficial com foto original ou cópia autenticada.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2079,7 +2347,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "6. Autorização de menor",
       "detail": "Autorização dos pais ou responsáveis com firma reconhecida. O Boletim 3 admite assinatura eletrônica Gov.br para “maiores de 16 anos”.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2091,7 +2358,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "7. Transporte",
       "detail": "Cópia do contrato do ônibus.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2103,7 +2369,6 @@
       "group": "pontos/documentos-e-pontuacao-geral",
       "title": "8. Motoristas",
       "detail": "Nome completo, telefone e cópia da CNH de cada motorista.",
-      "page": 13,
       "track": true,
       "schedule": [
         "pasta"
@@ -2115,7 +2380,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "I. Requisitos anuais no SGC",
       "detail": "Pontos regulares: 3.650. Bônus previstos: —.",
-      "page": 13,
       "track": false,
       "schedule": [
         "ano-sgc"
@@ -2127,7 +2391,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "II. Documentos obrigatórios",
       "detail": "Pontos regulares: 150. Bônus previstos: —.",
-      "page": 13,
       "track": false,
       "schedule": [
         "pasta"
@@ -2139,7 +2402,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "III. Inspeções",
       "detail": "Pontos regulares: 250. Bônus previstos: —.",
-      "page": 13,
       "track": false,
       "schedule": [
         "campo-bc",
@@ -2155,7 +2417,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "IV. Eventos",
       "detail": "Pontos regulares: 300. Bônus previstos: 150.",
-      "page": 13,
       "track": false,
       "schedule": [
         "provas",
@@ -2168,7 +2429,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "V. Impacto Barretos",
       "detail": "Pontos regulares: 200. Bônus previstos: —.",
-      "page": 13,
       "track": false,
       "schedule": [
         "impacto-ida",
@@ -2182,7 +2442,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "VI. Presença e Bíblia nos cultos",
       "detail": "Pontos regulares: 100. Bônus previstos: 50.",
-      "page": 13,
       "track": false,
       "schedule": [
         "cultos"
@@ -2194,7 +2453,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "VII. Disciplina",
       "detail": "Pontos regulares: 200. Bônus previstos: —.",
-      "page": 13,
       "track": false
     },
     {
@@ -2203,7 +2461,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "VIII. Concursos",
       "detail": "Pontos regulares: 150. Bônus previstos: —.",
-      "page": 13,
       "track": false,
       "schedule": [
         "palco2",
@@ -2216,7 +2473,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "IX. Bônus do manual",
       "detail": "Pontos regulares: —. Bônus previstos: 350.",
-      "page": 13,
       "track": false,
       "schedule": [
         "fanfarra",
@@ -2230,7 +2486,6 @@
       "group": "pontos/como-o-manual-distribui-os-pontos",
       "title": "Total do quadro original",
       "detail": "Pontos regulares: 5.000. Bônus previstos: 550.",
-      "page": 13,
       "track": false
     },
     {
@@ -2239,7 +2494,6 @@
       "group": "pontos/uniformes-60-pontos",
       "title": "1. Uniforme A",
       "detail": "100% do clube de gala completo e correto, no portal da USB em 16/01.",
-      "page": 14,
       "track": true,
       "points": "40 pts",
       "schedule": [
@@ -2253,7 +2507,6 @@
       "group": "pontos/uniformes-60-pontos",
       "title": "2. Uniforme B/C",
       "detail": "100% do clube uniformizado na Arena, em 13/01, das 9h às 12h.",
-      "page": 14,
       "track": true,
       "points": "20 pts",
       "schedule": [
@@ -2266,7 +2519,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "3. Montagem",
       "detail": "Acampamento pronto para a abertura.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2279,7 +2531,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "4. Demarcação",
       "detail": "Limites da área do clube sinalizados.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2292,7 +2543,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "5. Bandeiras",
       "detail": "Bandeiras dos Desbravadores e do clube. Posicionar corretamente as adicionais.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2305,7 +2555,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "6. Portal",
       "detail": "Portal construído com materiais que respeitem o meio ambiente.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2318,7 +2567,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "7. História do clube",
       "detail": "Exposição de cópias das fotos históricas.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2330,8 +2578,7 @@
       "task": "inspecao-08",
       "group": "pontos/acampamento-140-pontos",
       "title": "8. Quadro de nós",
-      "detail": "Expor o quadro de Amigo a Guia. Ver as seis classes na p. 9.",
-      "page": 14,
+      "detail": "Expor o quadro de Amigo a Guia. Consulte os cartões oficiais das seis classes.",
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2344,7 +2591,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "9. Barracas e Bíblias",
       "detail": "Barracas alinhadas e em ordem. Uma Bíblia sobre cada colchão. Colchões e mochilas protegidos em sacos plásticos.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2357,7 +2603,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "10. Móveis de pioneiria",
       "detail": "Apresentar dois móveis de acampamento feitos com pioneirias.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2370,7 +2615,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "11. Banquinhos",
       "detail": "Um banquinho para cada integrante.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2383,7 +2627,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "12. Água",
       "detail": "Manter água potável disponível para o clube.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2396,7 +2639,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "13. Primeiros socorros",
       "detail": "Apresentar a caixa de primeiros socorros do clube.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2409,7 +2651,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "14. Extintor",
       "detail": "Instalar o extintor de pó na cozinha, local atualizado pelo Boletim 3.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2422,7 +2663,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "15. Lixo",
       "detail": "Reservar um local para coleta de lixo.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2435,7 +2675,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "16. Organização",
       "detail": "Manter a área e os materiais em ordem.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2448,7 +2687,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "17. Higiene e limpeza",
       "detail": "Manter a área limpa durante o Campori.",
-      "page": 14,
       "track": true,
       "points": "5 pts",
       "schedule": [
@@ -2461,7 +2699,6 @@
       "group": "pontos/acampamento-140-pontos",
       "title": "18. Limpeza final",
       "detail": "Entregar o acampamento limpo no encerramento.",
-      "page": 14,
       "track": true,
       "points": "25 pts",
       "schedule": [
@@ -2474,7 +2711,6 @@
       "group": "pontos/cozinha-50-pontos",
       "title": "19. Cardápio",
       "detail": "Expor o cardápio ovolactovegetariano em local visível.",
-      "page": 14,
       "track": true,
       "points": "20 pts",
       "schedule": [
@@ -2487,7 +2723,6 @@
       "group": "pontos/cozinha-50-pontos",
       "title": "20. Equipe de cozinha",
       "detail": "Apresentar-se com roupa apropriada e touca.",
-      "page": 14,
       "track": true,
       "points": "10 pts",
       "schedule": [
@@ -2500,7 +2735,6 @@
       "group": "pontos/cozinha-50-pontos",
       "title": "21. Instalações",
       "detail": "Fogão, botijão e instalações elétricas em condições seguras.",
-      "page": 14,
       "track": true,
       "points": "20 pts",
       "schedule": [
@@ -2513,7 +2747,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P1. Sempre no Alvo",
       "detail": "Cumprir a etapa de memória das classes e o desafio de pontaria. Os acertos dentro do tempo entram na avaliação. Até 8 min.",
-      "page": 15,
       "track": true,
       "points": "50 por evento",
       "duration": "Até 8 minutos para toda a P1",
@@ -2527,7 +2760,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P2. Sempre Rumo ao Alto",
       "detail": "Um participante de cada classe e um da diretoria. O critério técnico é pelo menos 5 dos 7 atingirem o topo em até 4 min.",
-      "page": 15,
       "track": true,
       "points": "50 por evento",
       "duration": "Até 4 minutos para toda a P2",
@@ -2541,7 +2773,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P3. Labirinto das Classes",
       "detail": "Três participantes procuram as esferas. Apresentar ao menos 5 garante a pontuação máxima da prova. Até 5 min.",
-      "page": 15,
       "track": true,
       "points": "50 por evento",
       "duration": "Até 5 minutos para toda a P3",
@@ -2555,7 +2786,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P4. Sempre Usando a Armadura",
       "detail": "Identificar as insígnias, posicioná-las no uniforme e completar a etapa com o diretor. Até 12 min.",
-      "page": 15,
       "track": true,
       "points": "50 por evento",
       "duration": "Até 12 minutos para toda a P4",
@@ -2568,8 +2798,7 @@
       "task": "prova-p5",
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P5. Sempre Aguardando a Volta do Fiel e Verdadeiro",
-      "detail": "Responder perguntas das classes e concluir o percurso e a etapa de nós. São duas pessoas por classe. A lista do sorteio está na p. 9. Até 12 min.",
-      "page": 15,
+      "detail": "Responder perguntas das classes e concluir o percurso e a etapa de nós. São duas pessoas por classe. Os cinco nós do sorteio estão na aba Nós e provas. Até 12 min.",
       "track": true,
       "points": "50 por evento",
       "duration": "Até 12 minutos para toda a P5",
@@ -2583,7 +2812,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P6. Desafio do Cross",
       "detail": "Primeira parte de Sempre Superando Desafios. A equipe completa cinco obstáculos cooperativos. Até 10 min.",
-      "page": 15,
       "track": true,
       "points": "Ver regra da P6",
       "duration": "Até 10 minutos nesta etapa da P6",
@@ -2597,7 +2825,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "P6. Desafio das Portas",
       "detail": "Segunda parte de Sempre Superando Desafios. A equipe executa a tarefa da porta escolhida. Até 10 min.",
-      "page": 15,
       "track": true,
       "points": "Ver regra da P6",
       "duration": "Até 10 minutos nesta etapa da P6",
@@ -2611,7 +2838,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "Contagem da P6",
       "detail": "A ficha dá peso duplo a essa atividade para obter o troféu. O manual não reparte pontos de ranking entre Cross e Portas.",
-      "page": 15,
       "track": true,
       "schedule": [
         "provas",
@@ -2624,7 +2850,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "Desbrava Cross",
       "detail": "O regulamento anuncia sete eventos regulares mais o Desbrava Cross. As fichas P1 a P6 não dizem se o Desbrava Cross e o Desafio do Cross da P6 são a mesma atividade. Acompanhar o lançamento do SGC para evitar uma contagem em duplicidade.",
-      "page": 15,
       "track": true,
       "schedule": [
         "provas"
@@ -2636,7 +2861,6 @@
       "group": "pontos/provas-e-trofeu-de-participacao",
       "title": "Atividade especial de sábado",
       "detail": "O Manual de Orientações anuncia uma atividade na tarde de 16/01. A pontuação individual e o horário dessa atividade permanecem sem discriminação nos documentos consultados.",
-      "page": 15,
       "track": true,
       "schedule": [
         "sabado"
@@ -2648,7 +2872,6 @@
       "group": "pontos/impacto-barretos-200-pontos",
       "title": "Projeto da ASP",
       "detail": "Na chegada, entregar na tenda da USB um livro missionário novo de 2027 por inscrito, em português, e um kit de higiene completo por clube. Em 15/01, enviar a diretoria adulta na cota de 12% dos inscritos, arredondada para cima, para a distribuição de livros.",
-      "page": 16,
       "track": true,
       "points": "200 pts",
       "schedule": [
@@ -2663,7 +2886,6 @@
       "group": "pontos/presenca-e-disciplina-300-pontos-regulares-e-50-de-bonus",
       "title": "Presença na programação",
       "detail": "O clube recebe o crédito automaticamente. Todo o grupo deve permanecer no estádio durante os programas oficiais, até o final.",
-      "page": 16,
       "track": true,
       "points": "100 pts",
       "schedule": [
@@ -2676,7 +2898,6 @@
       "group": "pontos/presenca-e-disciplina-300-pontos-regulares-e-50-de-bonus",
       "title": "Bíblia pessoal nos cultos",
       "detail": "Cada integrante leva a sua. A equipe pode verificar no início ou no fim do programa. O bônus exige 100% do clube com Bíblia.",
-      "page": 16,
       "track": true,
       "points": "50 bônus",
       "schedule": [
@@ -2689,7 +2910,6 @@
       "group": "pontos/presenca-e-disciplina-300-pontos-regulares-e-50-de-bonus",
       "title": "Disciplina",
       "detail": "O clube recebe o crédito na chegada. Manter as unidades juntas, observar as regras de circulação, vestimenta e silêncio e orientar os visitantes vinculados.",
-      "page": 16,
       "track": true,
       "points": "200 pts"
     },
@@ -2699,7 +2919,6 @@
       "group": "pontos/concursos-150-pontos",
       "title": "Oratória",
       "detail": "Participar das eliminatórias do Campo/União. Mensagem de até 5 min no tema do Campori, nas categorias de 10–12 ou 13–15 anos. Os participantes pontuam independentemente da classificação.",
-      "page": 16,
       "track": true,
       "points": "50 pts",
       "schedule": [
@@ -2712,7 +2931,6 @@
       "group": "pontos/concursos-150-pontos",
       "title": "Música",
       "detail": "Participar das eliminatórias com letra e música originais, de desbravadores de 10–15 anos, no tema do Campori, sem uso de IA. Até 4 min. O clube participante pontua independentemente da classificação.",
-      "page": 16,
       "track": true,
       "points": "50 pts",
       "schedule": [
@@ -2725,7 +2943,6 @@
       "group": "pontos/concursos-150-pontos",
       "title": "Portal do clube",
       "detail": "Apresentar o portal conforme o manual. A avaliação considera tema, criatividade, estética e complexidade. A inspeção ambiental do portal tem outra linha, item 6 da Etapa III.",
-      "page": 16,
       "track": true,
       "points": "50 pts",
       "schedule": [
@@ -2738,7 +2955,6 @@
       "group": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "title": "Segurança pública",
       "detail": "Profissional registrado e em atividade, disponibilizado para a escala de policiamento interno. Cumprir todos os turnos atribuídos.",
-      "page": 17,
       "track": true,
       "points": "150 pts",
       "schedule": [
@@ -2751,7 +2967,6 @@
       "group": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "title": "Museus e Túnel do Tempo",
       "detail": "Realizar as visitas aos museus do Campori e ao Túnel do Tempo. O valor cobre o conjunto das visitas.",
-      "page": 17,
       "track": true,
       "points": "100 pts",
       "schedule": [
@@ -2764,7 +2979,6 @@
       "group": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "title": "Restaurante credenciado",
       "detail": "Optar pelo restaurante oficial e registrar a escolha no ranking, item E03-03, até 30/07/2026. Bônus pela opção registrada. A inspeção de cozinha consta nos itens 19–21.",
-      "page": 17,
       "track": true,
       "points": "50 pts",
       "schedule": [
@@ -2777,7 +2991,6 @@
       "group": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "title": "Bandas e Fanfarras",
       "detail": "Clube inscrito no SGC que se apresenta no turno designado. Luzeiros em 13/01, das 11h06 às 11h12, bateria B1.",
-      "page": 17,
       "track": true,
       "points": "25 pts",
       "schedule": [
@@ -2791,7 +3004,6 @@
       "group": "pontos/cinco-bonus-do-manual-de-orientacoes-350-pontos",
       "title": "Ordem Unida Criativa",
       "detail": "Clube inscrito no SGC que se apresenta no turno designado. Luzeiros em 13/01, das 11h18 às 11h24, bateria B2.",
-      "page": 17,
       "track": true,
       "points": "25 pts",
       "schedule": [
@@ -2805,12 +3017,17 @@
       "group": "pontos/bonus-divulgados-depois-do-manual",
       "title": "Projeto ADRA",
       "detail": "Cadastrar o clube, cumprir a trilha de Serviço Comunitário e registrar a mobilização. Validar os registros com o código do clube no estande da ADRA.",
-      "page": 17,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "adra",
         "especialidades"
+      ],
+      "refs": [
+        [
+          "b2",
+          9
+        ]
       ]
     },
     {
@@ -2819,11 +3036,16 @@
       "group": "pontos/bonus-divulgados-depois-do-manual",
       "title": "Bíblias para Angola, entrega parcial",
       "detail": "Entregar Bíblias em português, completas e em bom estado, ao monitor no Berrantão, em quantidade inferior à de inscritos.",
-      "page": 17,
       "track": true,
       "points": "50 pts",
       "schedule": [
         "angola"
+      ],
+      "refs": [
+        [
+          "b3",
+          15
+        ]
       ]
     },
     {
@@ -2832,11 +3054,16 @@
       "group": "pontos/bonus-divulgados-depois-do-manual",
       "title": "Bíblias para Angola, meta atingida",
       "detail": "Entregar quantidade igual ou superior ao total de inscritos do clube, no mesmo posto. Aplicar apenas a faixa correspondente à entrega.",
-      "page": 17,
       "track": true,
       "points": "100 pts",
       "schedule": [
         "angola"
+      ],
+      "refs": [
+        [
+          "b3",
+          15
+        ]
       ]
     },
     {
@@ -2845,11 +3072,16 @@
       "group": "pontos/situacoes-com-perda-de-pontos",
       "title": "Profissional informado que falta ou deixa de atender",
       "detail": "O desconto na saúde é o dobro da pontuação da categoria. Na segurança pública, o desconto é de 300 pontos. São funções com escala própria.",
-      "page": 17,
       "track": true,
       "schedule": [
         "escala-saude",
         "escala-seguranca"
+      ],
+      "refs": [
+        [
+          "mo",
+          25
+        ]
       ]
     },
     {
@@ -2858,10 +3090,15 @@
       "group": "pontos/situacoes-com-perda-de-pontos",
       "title": "Disciplina",
       "detail": "Em caso grave, a Comissão de Disciplina pode retirar até 1.000 pontos, inclusive de outras etapas. O manual também prevê perdas por lixo, vestimenta inadequada, uso indevido das instalações, buracos sem autorização e visitante Day Pass que ultrapasse as 18h.",
-      "page": 17,
       "track": true,
       "schedule": [
         "daypass"
+      ],
+      "refs": [
+        [
+          "mo",
+          35
+        ]
       ]
     },
     {
@@ -2870,77 +3107,76 @@
       "group": "pontos/situacoes-com-perda-de-pontos",
       "title": "Refeições irregulares",
       "detail": "A venda de refeições por clubes ou o fornecimento de cozinhas não credenciadas pode levar à desclassificação e à perda integral da pontuação.",
-      "page": 17,
-      "track": true
+      "track": true,
+      "refs": [
+        [
+          "mo",
+          27
+        ]
+      ]
+    },
+    {
+      "id": "p18-boletim-oficial-no-3-de-13-12-2026",
+      "task": "p18-boletim-oficial-no-3-de-13-12-2026",
+      "group": "consultas/documentos-usados-na-agenda",
+      "title": "Boletim Oficial nº 3",
+      "detail": "Inspeções, escalas da ASP e da USB e horários das apresentações. Luzeiros do Sul nas páginas 31 e 46.",
+      "track": false,
+      "document": "b3"
+    },
+    {
+      "id": "p18-boletim-oficial-no-2-de-29-10-2026",
+      "task": "p18-boletim-oficial-no-2-de-29-10-2026",
+      "group": "consultas/documentos-usados-na-agenda",
+      "title": "Boletim Oficial nº 2",
+      "detail": "Prazos, Day Pass, batismo, concursos, projeto ADRA e expositores.",
+      "track": false,
+      "document": "b2"
+    },
+    {
+      "id": "p18-boletim-oficial-no-1-de-19-07-2026",
+      "task": "p18-boletim-oficial-no-1-de-19-07-2026",
+      "group": "consultas/documentos-usados-na-agenda",
+      "title": "Boletim Oficial nº 1",
+      "detail": "Cozinhas, tendas, concursos, kit de higiene e livros missionários para o Impacto Barretos.",
+      "track": false,
+      "document": "b1"
     },
     {
       "id": "p18-manual-de-orientacoes-do-vi-campori-dsa",
       "task": "p18-manual-de-orientacoes-do-vi-campori-dsa",
       "group": "consultas/documentos-usados-na-agenda",
-      "title": "Manual de Orientações do VI Campori DSA",
-      "detail": "Edição atualizada em 05/11/2025. Inscrições, uniformes, montagem, segurança, pontuação, calendário e declaração de responsabilidade.",
-      "page": 18,
+      "title": "Manual de Orientações",
+      "detail": "Requisitos, pontuação, inspeções e anexos. O quadro de nós aparece na página 34 e o modelo de declaração na página 41.",
       "track": false,
-      "url": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/manual-de-orientacoes-vi-campori-dsa-2027/"
-    },
-    {
-      "id": "p18-guia-tutorial-para-inscricoes",
-      "task": "p18-guia-tutorial-para-inscricoes",
-      "group": "consultas/documentos-usados-na-agenda",
-      "title": "Guia Tutorial para Inscrições",
-      "detail": "Processo de inscrição, cotas, staff, inserção e trocas de participantes. Ver especialmente as pp. 2–3.",
-      "page": 18,
-      "track": false
+      "document": "mo"
     },
     {
       "id": "p18-manual-de-eventos",
       "task": "p18-manual-de-eventos",
       "group": "consultas/documentos-usados-na-agenda",
       "title": "Manual de Eventos",
-      "detail": "Quadro de participação da edição Ômega, regulamento do troféu e fichas P1 a P6. O quadro coloca a USB na quinta-feira, 14/01.",
-      "page": 18,
+      "detail": "Escala das Uniões, regulamento do troféu e instruções das provas P1 a P6.",
       "track": false,
-      "url": "https://camporidsa.org/pt/manuais/manual-de-eventos-do-vi-campori-dsa-2027/"
+      "document": "ev"
     },
     {
-      "id": "p18-boletim-oficial-no-1-de-19-07-2026",
-      "task": "p18-boletim-oficial-no-1-de-19-07-2026",
+      "id": "p18-guia-tutorial-para-inscricoes",
+      "task": "p18-guia-tutorial-para-inscricoes",
       "group": "consultas/documentos-usados-na-agenda",
-      "title": "Boletim Oficial nº 1, de 19/07/2026",
-      "detail": "Planetário, cozinha, tendas, concursos, composição do kit e livro missionário de 2027. O título de 2027 é exigido expressamente na p. 11.",
-      "page": 18,
+      "title": "Guia Tutorial para Inscrições",
+      "detail": "Cotas, cadastro, trocas no SGC e inscrições da equipe de apoio. Veja as páginas 2 e 3.",
       "track": false,
-      "url": "https://img.adv.st/camporidsa/pt/2026/08/012026_PT_BoletimOficial_VICAMPORIDSA2027-2.pdf"
-    },
-    {
-      "id": "p18-boletim-oficial-no-2-de-29-10-2026",
-      "task": "p18-boletim-oficial-no-2-de-29-10-2026",
-      "group": "consultas/documentos-usados-na-agenda",
-      "title": "Boletim Oficial nº 2, de 29/10/2026",
-      "detail": "Acesso, prazos, visitantes, batismo, Escola Sabatina, concursos no palco 2, projeto ADRA e expositores.",
-      "page": 18,
-      "track": false,
-      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2026/campori/022026_PT_BoletimOficial_VICAMPORIDSA2027.pdf"
-    },
-    {
-      "id": "p18-boletim-oficial-no-3-de-13-12-2026",
-      "task": "p18-boletim-oficial-no-3-de-13-12-2026",
-      "group": "consultas/documentos-usados-na-agenda",
-      "title": "Boletim Oficial nº 3, de 13/12/2026",
-      "detail": "Exemplar oficial recebido pelo clube. Inspeções e triagem nas pp. 4–7, serviços nas pp. 7–9, Impacto da ASP na p. 14, Bíblias e especialidades nas pp. 15–16. Luzeiros do Sul identificado nominalmente nas pp. 31 e 46.",
-      "page": 18,
-      "track": false,
-      "url": "https://downloads.adventistas.org/pt/desbravadores/materiais/boletim-oficial-no-03-2026-vi-campori-dsa-2027/"
+      "document": "guia"
     },
     {
       "id": "p18-cartoes-das-seis-classes-ministerio-de-desbravadores-da-dsa",
       "task": "p18-cartoes-das-seis-classes-ministerio-de-desbravadores-da-dsa",
       "group": "consultas/documentos-usados-na-agenda",
-      "title": "Cartões das seis classes, Ministério de Desbravadores da DSA",
-      "detail": "Os requisitos das classes e as fichas das especialidades servem de referência ao quadro de nós da p. 9. Nessa página, cada classe tem seu próprio link.",
-      "page": 18,
+      "title": "Cartões das seis classes",
+      "detail": "Requisitos oficiais de Amigo, Companheiro, Pesquisador, Pioneiro, Excursionista e Guia.",
       "track": false,
-      "url": "https://www.adventistas.org/pt/desbravadores/classes/"
+      "document": "classes"
     },
     {
       "id": "p18-pelo-luzeiros",
@@ -2948,7 +3184,6 @@
       "group": "consultas/o-que-ainda-depende-de-confirmacao",
       "title": "Pelo Luzeiros",
       "detail": "Horário e ponto de embarque em Paranaguá, responsáveis por cada grupo e previsão da chegada de volta às famílias.",
-      "page": 18,
       "track": true,
       "schedule": [
         "partida",
@@ -2961,7 +3196,6 @@
       "group": "consultas/o-que-ainda-depende-de-confirmacao",
       "title": "Pela organização",
       "detail": "Horário exato da abertura, encerramento e liberação dos ônibus, sequência das estações da quinta, sessões do Planetário, especialidades e visitas, horário do batismo e detalhe da atividade especial do sábado.",
-      "page": 18,
       "track": true
     },
     {
@@ -2970,7 +3204,6 @@
       "group": "consultas/anotacoes-da-diretoria",
       "title": "Embarque em Paranaguá, 11/01",
       "detail": "Registrar a confirmação do clube nos campos de horário e observação da equipe.",
-      "page": 18,
       "track": true,
       "schedule": [
         "partida"
@@ -2982,7 +3215,6 @@
       "group": "consultas/anotacoes-da-diretoria",
       "title": "Abertura, 12/01",
       "detail": "Registrar a confirmação do clube nos campos de horário e observação da equipe.",
-      "page": 18,
       "track": true,
       "schedule": [
         "abertura",
@@ -2995,7 +3227,6 @@
       "group": "consultas/anotacoes-da-diretoria",
       "title": "Encerramento e retorno, 17/01",
       "detail": "Registrar a confirmação do clube nos campos de horário e observação da equipe.",
-      "page": 18,
       "track": true,
       "schedule": [
         "encerramento"
@@ -3007,7 +3238,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Catau",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3020,7 +3250,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Cego",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3033,7 +3262,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Cirurgião",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3046,7 +3274,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Direito",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3059,7 +3286,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Escota",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3072,7 +3298,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Fateixa",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3085,7 +3310,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Nó de gancho",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3098,7 +3322,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Lais de guia",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3111,7 +3334,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Lais de guia duplo",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3124,7 +3346,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Ordinário",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3137,7 +3358,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Pescador",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3150,7 +3370,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Simples",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3163,7 +3382,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Volta da ribeira",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3176,7 +3394,6 @@
       "group": "nos/amigo-nos-do-cartao",
       "title": "Volta do fiel",
       "detail": "Preparar e identificar a amostra para a classe de Amigo. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/amigo-e-amigo-da-natureza/",
       "schedule": [
@@ -3189,7 +3406,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Caminhoneiro",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3202,7 +3418,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Direito",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3215,7 +3430,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Duplo",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3228,7 +3442,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Escota",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3241,7 +3454,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Lais de guia",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3254,7 +3466,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Oito",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3267,7 +3478,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Simples",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3280,7 +3490,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Volta do fiel",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3293,7 +3502,6 @@
       "group": "nos/companheiro-nos-do-cartao",
       "title": "Volta do salteador",
       "detail": "Preparar e identificar a amostra para a classe de Companheiro. O quadro completo vale 5 pontos para o clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/companheiro-e-companheiro-de-excursionismo/",
       "schedule": [
@@ -3306,7 +3514,6 @@
       "group": "nos/p5-treino-do-sorteio",
       "title": "Direito",
       "detail": "Treinar este nó com as duplas das seis classes para o sorteio da prova de 14/01.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -3319,7 +3526,6 @@
       "group": "nos/p5-treino-do-sorteio",
       "title": "Lais de guia",
       "detail": "Treinar este nó com as duplas das seis classes para o sorteio da prova de 14/01.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -3332,7 +3538,6 @@
       "group": "nos/p5-treino-do-sorteio",
       "title": "Pescador",
       "detail": "Treinar este nó com as duplas das seis classes para o sorteio da prova de 14/01.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -3345,7 +3550,6 @@
       "group": "nos/p5-treino-do-sorteio",
       "title": "Simples",
       "detail": "Treinar este nó com as duplas das seis classes para o sorteio da prova de 14/01.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -3358,7 +3562,6 @@
       "group": "nos/p5-treino-do-sorteio",
       "title": "Oito",
       "detail": "Treinar este nó com as duplas das seis classes para o sorteio da prova de 14/01.",
-      "page": 9,
       "track": true,
       "duration": "Até 12 minutos para toda a P5",
       "schedule": [
@@ -3371,7 +3574,6 @@
       "group": "nos/pesquisador-preparacao-do-quadro",
       "title": "Amarra quadrada",
       "detail": "Referência do caderno da classe avançada Pesquisador de Campo e Bosque, item 8. Identificar no quadro a amarra ilustrada e usá-la no preparo do móvel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -3384,7 +3586,6 @@
       "group": "nos/pesquisador-preparacao-do-quadro",
       "title": "Amarra diagonal",
       "detail": "Referência do caderno da classe avançada Pesquisador de Campo e Bosque, item 8. Identificar no quadro a amarra ilustrada e usá-la no preparo do móvel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -3397,7 +3598,6 @@
       "group": "nos/pesquisador-preparacao-do-quadro",
       "title": "Amarra circular",
       "detail": "Referência do caderno da classe avançada Pesquisador de Campo e Bosque, item 8. Identificar no quadro a amarra ilustrada e usá-la no preparo do móvel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -3410,7 +3610,6 @@
       "group": "nos/pesquisador-preparacao-do-quadro",
       "title": "Amarra contínua",
       "detail": "Referência do caderno da classe avançada Pesquisador de Campo e Bosque, item 8. Identificar no quadro a amarra ilustrada e usá-la no preparo do móvel.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -3423,7 +3622,6 @@
       "group": "nos/pesquisador-preparacao-do-quadro",
       "title": "Móvel com amarras",
       "detail": "Preparar o móvel pedido na classe avançada Pesquisador de Campo e Bosque.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pesquisador-e-pesquisador-de-campo-e-bosque/",
       "schedule": [
@@ -3436,7 +3634,6 @@
       "group": "nos/pioneiro-preparacao-do-quadro",
       "title": "Nós para unir cordas",
       "detail": "Resgate Básico pede pelo menos três nós de união. No quadro do clube podem ser usados, por exemplo, escota, pescador e ordinário.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pioneiro-e-pioneiro-de-novas-fronteiras/",
       "schedule": [
@@ -3449,7 +3646,6 @@
       "group": "nos/pioneiro-preparacao-do-quadro",
       "title": "Nó para encurtar uma corda",
       "detail": "O cartão pede um nó para essa finalidade. Catau é um exemplo de amostra para o quadro.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pioneiro-e-pioneiro-de-novas-fronteiras/",
       "schedule": [
@@ -3462,7 +3658,6 @@
       "group": "nos/pioneiro-preparacao-do-quadro",
       "title": "Nó com laçada para resgate",
       "detail": "O cartão pede um nó para envolver uma pessoa em resgate. Para a exposição, o lais de guia é um exemplo de amostra.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/pioneiro-e-pioneiro-de-novas-fronteiras/",
       "schedule": [
@@ -3475,7 +3670,6 @@
       "group": "nos/excursionista-preparacao-do-quadro",
       "title": "Amarra quadrada",
       "detail": "Referência da especialidade de Pioneirias para a classe. Identificar a amostra no quadro do clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -3488,7 +3682,6 @@
       "group": "nos/excursionista-preparacao-do-quadro",
       "title": "Amarra diagonal",
       "detail": "Referência da especialidade de Pioneirias para a classe. Identificar a amostra no quadro do clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -3501,7 +3694,6 @@
       "group": "nos/excursionista-preparacao-do-quadro",
       "title": "Amarra paralela ou redonda",
       "detail": "Referência da especialidade de Pioneirias para a classe. Identificar a amostra no quadro do clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -3514,7 +3706,6 @@
       "group": "nos/excursionista-preparacao-do-quadro",
       "title": "Amarra contínua",
       "detail": "Referência da especialidade de Pioneirias para a classe. Identificar a amostra no quadro do clube.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -3527,7 +3718,6 @@
       "group": "nos/excursionista-preparacao-do-quadro",
       "title": "Móvel e portal",
       "detail": "Na avançada Excursionista na Mata, a unidade constrói um móvel e um portal.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/excursionista-e-excursionista-na-mata/",
       "schedule": [
@@ -3540,7 +3730,6 @@
       "group": "nos/guia-preparacao-do-quadro",
       "title": "Móvel em tamanho real",
       "detail": "O requisito VIII.3 pede construir e usar um móvel em tamanho real com nós e amarras. A classe pode identificar no quadro as amarras que utilizou. O cartão deixa a escolha dos nós em aberto.",
-      "page": 9,
       "track": true,
       "url": "https://www.adventistas.org/pt/desbravadores/classes/guia-e-guia-de-exploracao/",
       "schedule": [
@@ -3551,34 +3740,49 @@
   "scheduleSources": {
     "b3": {
       "name": "Boletim 3",
-      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2026/campori/032026_PT_BoletimOficial_VICAMPORIDSA2027.pdf"
+      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2026/campori/032026_PT_BoletimOficial_VICAMPORIDSA2027.pdf",
+      "pdf": true,
+      "publisher": "https://downloads.adventistas.org/pt/desbravadores/materiais/boletim-oficial-no-03-2026-vi-campori-dsa-2027/"
     },
     "b2": {
       "name": "Boletim 2",
-      "unit": "item",
-      "url": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/boletim-oficial-no-02-2026-vi-campori-dsa-2027/"
+      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2026/campori/022026_PT_BoletimOficial_VICAMPORIDSA2027.pdf",
+      "pdf": true,
+      "publisher": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/boletim-oficial-no-02-2026-vi-campori-dsa-2027/"
     },
     "b1": {
       "name": "Boletim 1",
-      "url": "https://img.adv.st/camporidsa/pt/2026/08/012026_PT_BoletimOficial_VICAMPORIDSA2027-2.pdf"
+      "url": "https://img.adv.st/camporidsa/pt/2026/08/012026_PT_BoletimOficial_VICAMPORIDSA2027-2.pdf",
+      "pdf": true,
+      "publisher": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/boletim-oficial-no-01-2026-vi-campori-dsa-2027/"
     },
     "ev": {
       "name": "Manual de Eventos",
-      "section": "Regulamento geral",
-      "url": "https://camporidsa.org/pt/manuais/manual-de-eventos-do-vi-campori-dsa-2027/"
+      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2026/campori/PT_Manual%20de%20Eventos%20VI%20Campori%20DSA.pdf",
+      "pdf": true,
+      "publisher": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/manual-de-eventos-do-vi-campori-dsa-2027/"
     },
     "mo": {
       "name": "Manual de Orientações",
-      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2025/Campori/pt_manual_de_orientacoes_vicamporidsa2027-v2.pdf"
+      "url": "https://f000.backblazeb2.com/file/deptos/desbravadores/br/2025/Campori/pt_manual_de_orientacoes_vicamporidsa2027-v2.pdf",
+      "pdf": true,
+      "publisher": "https://downloads.adventistas.org/pt/desbravadores/manuais-e-guias/manual-de-orientacoes-vi-campori-dsa-2027/"
     },
     "mundial": {
       "name": "Dia Mundial 2026",
       "section": "Calendário da DSA",
       "url": "https://downloads.adventistas.org/pt/desbravadores/logomarcas/dia-mundial-dos-desbravadores-2026/"
     },
-    "agenda": {
-      "name": "Agenda do clube",
-      "url": "agenda-impressao.pdf"
+    "guia": {
+      "name": "Guia Tutorial para Inscrições",
+      "pdf": true,
+      "url": "https://ugc.production.linktr.ee/419b874b-3305-4ae6-b5a7-40436fdb5e9b_PT-GUIA-TUTORIAL-PARA-INSCRICOES-VI-Campori-DSA.pdf",
+      "publisher": "https://linktr.ee/dbv.apo",
+      "publisherLabel": "Divulgação pela APO"
+    },
+    "classes": {
+      "name": "Cartões das classes",
+      "url": "https://www.adventistas.org/pt/desbravadores/classes/classes-requisitos/"
     }
   },
   "schedules": {
@@ -3601,8 +3805,8 @@
       "note": "Consultar o Guia de Inscrições para as condições da troca.",
       "refs": [
         [
-          "agenda",
-          1
+          "guia",
+          3
         ]
       ]
     },
@@ -3613,8 +3817,8 @@
       "note": "A regra aplicável aos últimos dias da edição Ômega deve ser confirmada com o Campo.",
       "refs": [
         [
-          "agenda",
-          1
+          "guia",
+          3
         ],
         [
           "b3",
@@ -3639,12 +3843,8 @@
       "label": "Saída de Paranaguá",
       "when": "Seg. 11/01 · hora a confirmar",
       "note": "Data prevista pelo clube. A diretoria pode registrar a hora de embarque no painel.",
-      "refs": [
-        [
-          "agenda",
-          1
-        ]
-      ]
+      "refs": [],
+      "local": true
     },
     "mercado-prazo": {
       "scope": "Geral",
@@ -3918,7 +4118,7 @@
       "refs": [
         [
           "b2",
-          8
+          5
         ],
         [
           "b3",
@@ -3934,7 +4134,7 @@
       "refs": [
         [
           "b2",
-          12
+          8
         ]
       ]
     },
@@ -3986,7 +4186,7 @@
       "refs": [
         [
           "b2",
-          7
+          5
         ]
       ]
     },
@@ -4154,7 +4354,7 @@
       "refs": [
         [
           "b2",
-          15
+          9
         ]
       ]
     },
@@ -4194,7 +4394,7 @@
       "refs": [
         [
           "b2",
-          9
+          6
         ]
       ]
     },
@@ -4314,7 +4514,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4326,7 +4526,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4338,7 +4538,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4374,13 +4574,9 @@
       "scope": "Luzeiros do Sul",
       "label": "Ensaio da equipe",
       "when": "Data e horário a combinar",
-      "note": "O horário da apresentação oficial está indicado abaixo para organizar o ensaio.",
-      "refs": [
-        [
-          "agenda",
-          8
-        ]
-      ]
+      "note": "A diretoria define o horário do ensaio. A escala oficial da apresentação aparece nesta ficha.",
+      "refs": [],
+      "local": true
     },
     "trofeu": {
       "scope": "USB",
@@ -4481,8 +4677,12 @@
       "note": "Música tema prevista para 19/06 e data de corte para a idade dos desbravadores em 30/06.",
       "refs": [
         [
-          "agenda",
-          10
+          "mo",
+          38
+        ],
+        [
+          "mo",
+          12
         ]
       ]
     },
@@ -4518,7 +4718,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4530,7 +4730,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4542,7 +4742,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },
@@ -4554,7 +4754,7 @@
       "refs": [
         [
           "b2",
-          1
+          3
         ]
       ]
     },

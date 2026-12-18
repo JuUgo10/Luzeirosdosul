@@ -5,7 +5,8 @@ const teamPage = "https://luzeiros-do-sul-pontuacao.juugo10.chatgpt.site/campori
 const checklistPage = teamPage + "?aba=checklist";
 const defaultTab = team ? "checklist" : "agenda";
 const assets = new URL(root.dataset.assets || "./", location.href);
-const pdf = new URL("agenda-impressao.pdf",assets).href;
+const documentGroup = "consultas/documentos-usados-na-agenda";
+const documentsPage = locationFor(location.href,"consultas","") + "#documentos-oficiais";
 const statuses = {pendente:"Pendente", andamento:"Em andamento", concluido:"Concluído", dispensado:"Dispensado"};
 const fields = {title:"Nome da tarefa", assignee:"Responsável", space:"Espaço", status:"Andamento", dueDate:"Data combinada", dueTime:"Hora combinada", note:"Observações"};
 const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\b(\d{1,2}):(\d{2})\b/g,"$1h$2");
@@ -28,6 +29,12 @@ function el(tag, cls, value) {
 function link(label, target, cls) {
   const node = el("a",cls,label);
   node.href = target;
+  return node;
+}
+function readingLink(label, target, cls) {
+  const node = link(label,target,cls);
+  node.target = "_blank";
+  node.rel = "noopener noreferrer";
   return node;
 }
 function button(label, cls, act) {
@@ -92,7 +99,7 @@ mark.src = team ? "/clube.png" : "../assets/favicon.svg"; mark.alt = "";
 brand.append(mark,document.createTextNode("Luzeiros do Sul"));
 const topLinks = el("nav","ca-toplinks");
 topLinks.setAttribute("aria-label","Links do clube");
-topLinks.append(link("Agenda em PDF",pdf));
+topLinks.append(link("Manuais e boletins",documentsPage));
 if (team) topLinks.append(link("Painel do clube","/"));
 head.append(brand,topLinks); header.append(head);
 const skip = link("Ir para a agenda","#conteudo","ca-skip");
@@ -127,7 +134,7 @@ if (team) listHead.append(button("+ Novo item","ca-button primary",() => {
   openDetail(customItem(emptyRow(id)),true);
 }));
 const list = el("div"), footer = el("footer","ca-footer ca-wrap");
-footer.append(link("Abrir a agenda completa em PDF",pdf));
+footer.append(link("Consultar manuais e boletins oficiais",documentsPage));
 if (team) footer.append(document.createTextNode(" · "),link("Site do Luzeiros do Sul",new URL("../",publicPage).href));
 const modal = el("dialog","ca-dialog"); modal.setAttribute("aria-labelledby","ca-item-title");
 if (team) main.append(nav,listHead,checklistHelp,toolbar,alertBox,notice,list);
@@ -149,6 +156,21 @@ function unscheduled(item) {
   if (item.custom) return "Horário a combinar pela equipe";
   return item.track ? "Sem horário publicado para este item" : "Referência sem horário próprio";
 }
+function sourceLink([code,page]) {
+  const doc = catalog.scheduleSources[code];
+  const url = new URL(doc.url);
+  const label = doc.section || (page ? "p. " + page : "");
+  if (doc.pdf && page) url.hash = "page=" + page;
+  return readingLink(doc.name + (label ? " · " + label : ""),url.href);
+}
+function documentRow(item) {
+  const doc = catalog.scheduleSources[item.document];
+  const row = el("div","ca-documento");
+  const title = item.title + (doc.pdf ? " (PDF)" : "");
+  row.append(readingLink(title,doc.url,"ca-doc-title"),el("p","",item.detail));
+  if (doc.publisher) row.append(readingLink(doc.publisherLabel || "Página da DSA",doc.publisher,"ca-doc-publisher"));
+  return row;
+}
 function scheduleDetails(item) {
   const section = el("section","ca-schedule");
   section.setAttribute("aria-label","Horários do item");
@@ -159,13 +181,8 @@ function scheduleDetails(item) {
     line.append(el("p","ca-scope",slot.label + " · " + slot.scope),
       el("p","ca-time",slot.when), el("p","ca-time-note",slot.note));
     const sources = el("div","ca-time-sources");
-    for (const [code,number] of slot.refs) {
-      const doc = catalog.scheduleSources[code];
-      const suffix = doc.section || ((doc.unit || "p.") + " " + number);
-      const url = new URL(doc.url,assets);
-      if (!doc.section && !doc.unit) url.hash = "page=" + number;
-      sources.append(link(doc.name + " · " + suffix,url.href));
-    }
+    for (const reference of slot.refs) sources.append(sourceLink(reference));
+    if (slot.local) sources.append(el("span","ca-local-source","Planejamento da diretoria do Luzeiros"));
     line.append(sources);
     section.append(line);
   }
@@ -181,6 +198,8 @@ function remember(row) {
   return rows.get(row.id);
 }
 function filterItem(item, query) {
+  if (active === "consultas" && item.document)
+    return !query || normalize([item.title,item.detail,byGroup.get(item.group).name].join(" ")).includes(query);
   const data = team ? rowFor(item) : {};
   if (team && ((statusFilter.value || whoFilter.value || spaceFilter.value) && !item.track)) return false;
   if (team && statusFilter.value && statusFilter.value !== data.status) return false;
@@ -309,6 +328,7 @@ async function toggleCompletion(item, box) {
   }
 }
 function itemLink(item) {
+  if (item.document) return documentRow(item);
   const data = rowFor(item), node = link("",locationFor(location.href,active,item.id),"ca-row");
   const block = el("span"), title = el("span","ca-row-title",taskTitle(item));
   block.append(title);
@@ -356,6 +376,7 @@ function renderList() {
   count.textContent = checklist && loaded ? totalCompleted + " de " + total + " concluídos" : total + (total === 1 ? " item" : " itens");
   const nodes = groups.map((g,index) => {
     const group = el("details","ca-group"), summary = el("summary");
+    if (g.id === documentGroup) group.id = "documentos-oficiais";
     const groupCount = checklist && loaded ? completed(g.items) + " / " + g.items.length : g.items.length + (g.items.length === 1 ? " item" : " itens");
     summary.append(el("span","",g.name),el("span","ca-count",groupCount));
     group.open = expanded.has(g.id) ? expanded.get(g.id) : Boolean(query || index === 0 || active === "equipe");
@@ -414,15 +435,26 @@ function openDetail(item,push = false) {
     const feedback = el("p","ca-notice"); feedback.dataset.checkFeedback = ""; feedback.setAttribute("role","status");
     inner.append(completionControl(item,true),feedback);
   }
-  if (!item.custom && taskTitle(item) !== item.title) inner.append(el("p","ca-meta","Na agenda oficial: " + item.title));
-  inner.append(scheduleDetails(item));
+  if (!item.custom && taskTitle(item) !== item.title) inner.append(el("p","ca-meta","Nome original da tarefa · " + item.title));
+  if (item.document) inner.append(documentRow(item));
+  else inner.append(scheduleDetails(item));
   if (item.points) inner.append(el("p","ca-details-meta",item.points));
-  if (item.detail) inner.append(el("p","ca-detail",item.detail));
+  if (item.detail && !item.document) inner.append(el("p","ca-detail",item.detail));
   const sources = el("div","ca-detail-links");
-  if (item.page) sources.append(link("Ver página " + item.page + " da agenda",pdf + "#page=" + item.page));
-  if (item.url && /^https:\/\//i.test(item.url)) sources.append(link("Abrir fonte",item.url));
+  const shown = new Set(slotsFor(item).flatMap(slot => slot.refs.map(([code,page]) => code + "/" + page)));
+  const extra = [...(item.refs || []), ...(byGroup.get(item.group)?.refs || [])];
+  for (const [code,page] of extra) {
+    const key = code + "/" + page;
+    if (!shown.has(key)) sources.append(sourceLink([code,page]));
+    shown.add(key);
+  }
+  if (item.url) {
+    const title = item.url.includes("adventistas.org/pt/desbravadores/classes/") ? "Consultar o cartão oficial da classe" : "Abrir o formulário indicado";
+    sources.append(readingLink(title,item.url));
+  }
   if (item.task === "inspecao-08") sources.append(link("Abrir o quadro das seis classes",locationFor(location.href,"nos","")));
   if (item.id.startsWith("nos-") && item.group.endsWith("quadro-de-nos-por-classe")) sources.append(link("Ver item 8 da inspeção · 5 pontos",locationFor(location.href,"pontos","inspecao-08")));
+  sources.append(readingLink("Manuais e boletins oficiais",documentsPage));
   inner.append(sources);
   if (item.track && !team) inner.append(link("Marcar ou editar no checklist",locationFor(teamPage,"checklist",item.id),"ca-button primary"));
   if (item.track && team && loaded) inner.append(buildEditor(item));
@@ -528,7 +560,7 @@ function followURL() {
 async function start() {
   try {
     const embedded = document.getElementById("campori-catalogo");
-    catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json?v=20261217-horarios",assets));
+    catalog = embedded ? JSON.parse(embedded.textContent) : await readAgendaJSON(new URL("catalogo.json?v=20261218-fontes",assets));
     byGroup = new Map(catalog.groups.map(g => [g.id,g])); official = new Map(catalog.items.map(i => [i.id,i]));
     tabs = team ? {checklist:"Checklist",...catalog.tabs,equipe:"Espaços da equipe"} : catalog.tabs;
     for (const [key,name] of Object.entries(tabs)) {
@@ -551,7 +583,7 @@ async function start() {
     }
   } catch {
     const feedback = root.querySelector("[data-agenda-status]") || alertBox;
-    feedback.replaceChildren(document.createTextNode("Não foi possível abrir a versão interativa. "),link("Abrir a agenda em PDF",pdf),button("Tentar novamente","ca-mini",() => location.reload()));
+    feedback.replaceChildren(document.createTextNode("Não foi possível abrir a versão interativa. "),link("Consultar manuais e boletins",documentsPage),button("Tentar novamente","ca-mini",() => location.reload()));
   }
 }
 start();
